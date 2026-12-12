@@ -1,0 +1,3 @@
+Fredoka (c) The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One).
+Licenciada sob a SIL Open Font License 1.1: https://openfontlicense.org
+Pode ser usada, embutida e redistribuída livremente junto com este projeto.

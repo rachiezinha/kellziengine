@@ -1,0 +1,1379 @@
+{
+  "_como_usar": "NPCs (figurantes fixos da Cidade Absurda). Mesmo modelo do elenco (personagens.json): corpo fixo, roupa padrão e ajustes_de_roupa por situação; qualquer roupa de roupas.json serve. Use o id em elenco.personagem/cena/video como se fosse do elenco. Eles NÃO substituem o elenco fixo: entram como prefeito, fiscal, vizinha, juíza etc.",
+  "prefeito": {
+    "nome": "Prefeito Leôncio",
+    "apelido": "O Autor das Leis",
+    "papel": "Inventa a lei absurda e anuncia no microfone.",
+    "pele": "#f1c9a5",
+    "bochecha": "#f2a09a",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "penteado",
+      "cor": "#b8b8be",
+      "sombra": "#8a8a92"
+    },
+    "acessorios": {
+      "bigode": {
+        "cor": "#8a8a8a",
+        "tipo": "guidao"
+      },
+      "rugas": true
+    },
+    "corpo": {
+      "largura": 1.14,
+      "barriga": true,
+      "rosto": 1.04
+    },
+    "assinatura": "#1f3a6e",
+    "assinatura2": "#e8b62e",
+    "altura": 0.98,
+    "pose_padrao": "apresentando",
+    "item_marca": "microfone",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#1f3a6e",
+        "manga": "longa",
+        "gola": "paleto",
+        "interna": "#fbf5e8",
+        "botao": "#e8b62e"
+      },
+      "gravata": {
+        "cor": "#a8302c"
+      },
+      "faixa": {
+        "cores": [
+          "#2f8a4a",
+          "#f2c94c"
+        ]
+      },
+      "calca": {
+        "cor": "#1f3a6e"
+      },
+      "botas": {
+        "cor": "#1c1c22",
+        "cano": "baixo"
+      },
+      "item": {
+        "tipo": "microfone"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "a faixa de prefeito nunca sai: nem de pijama, nem na praia, nem de armadura",
+      "guerreiro": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "mago": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "ladino": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "bardo": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "clerigo": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "arqueiro": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "realeza": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        },
+        "item": {
+          "tipo": "pergaminho"
+        }
+      },
+      "pirata": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "aldeao": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "cidade": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        },
+        "camisa": {
+          "cor": "#fbf5e8",
+          "manga": "curta",
+          "gola": "redonda"
+        },
+        "item": {
+          "tipo": "microfone"
+        }
+      },
+      "pijama": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        },
+        "camisa": {
+          "cor": "#f6e3a0",
+          "manga": "longa",
+          "listras": "#e8b62e"
+        },
+        "calca": {
+          "cor": "#f6e3a0",
+          "listras": "#e8b62e"
+        },
+        "chapeu": {
+          "tipo": "touca",
+          "cor": "#1f3a6e",
+          "pompom": "#e8b62e"
+        },
+        "item": {
+          "tipo": "pergaminho"
+        }
+      },
+      "exercicio": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "festa_junina": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        },
+        "item": {
+          "tipo": "microfone"
+        }
+      },
+      "praia": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        },
+        "item": {
+          "tipo": "microfone"
+        }
+      },
+      "inverno": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      },
+      "gala": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        },
+        "gravata": {
+          "cor": "#e8b62e",
+          "tipo": "borboleta"
+        }
+      },
+      "chef": {
+        "faixa": {
+          "cores": [
+            "#2f8a4a",
+            "#f2c94c"
+          ]
+        }
+      }
+    }
+  },
+  "fiscal": {
+    "nome": "Fiscal Gervásio",
+    "apelido": "O Fiscal da Lei",
+    "papel": "Aplica a lei absurda: apita, anota e multa.",
+    "pele": "#e8b48c",
+    "bochecha": "#e88a7a",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "liso_curto",
+      "cor": "#3a2a20",
+      "sombra": "#2a1c14"
+    },
+    "acessorios": {
+      "bigode": {
+        "cor": "#3a2a20",
+        "tipo": "escovinha"
+      },
+      "apito": {
+        "cor": "#e8b62e",
+        "cordao": "#e8495f"
+      }
+    },
+    "corpo": {
+      "largura": 0.9
+    },
+    "assinatura": "#e8792a",
+    "assinatura2": "#2f3a4a",
+    "altura": 1.1,
+    "pose_padrao": "maos_na_cintura",
+    "item_marca": "prancheta",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#cfd8e0",
+        "manga": "curta"
+      },
+      "colete": {
+        "cor": "#e8792a",
+        "borda": "#f2e24a"
+      },
+      "calca": {
+        "cor": "#2f3a4a"
+      },
+      "cinto": {
+        "cor": "#1c1c22",
+        "fivela": "#9aa6b5"
+      },
+      "botas": {
+        "cor": "#1c1c22",
+        "cano": "alto"
+      },
+      "chapeu": {
+        "tipo": "bone",
+        "cor": "#2f3a4a"
+      },
+      "item": {
+        "tipo": "prancheta"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "colete refletivo e prancheta sempre: fiscaliza até na festa",
+      "guerreiro": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "espada"
+        }
+      },
+      "mago": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "ladino": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "bardo": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "clerigo": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "arqueiro": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "realeza": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "pergaminho"
+        }
+      },
+      "pirata": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "aldeao": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "cidade": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "pijama": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        },
+        "chapeu": {
+          "tipo": "touca",
+          "cor": "#e8792a",
+          "pompom": "#f2e24a"
+        }
+      },
+      "exercicio": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "festa_junina": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "praia": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        },
+        "chapeu": {
+          "tipo": "bone",
+          "cor": "#e8792a"
+        }
+      },
+      "inverno": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "chef": {
+        "colete": {
+          "cor": "#e8792a",
+          "borda": "#f2e24a"
+        },
+        "item": {
+          "tipo": "prancheta"
+        }
+      },
+      "gala": {
+        "item": {
+          "tipo": "prancheta"
+        },
+        "gravata": {
+          "cor": "#e8792a",
+          "tipo": "borboleta"
+        }
+      }
+    }
+  },
+  "dona_neide": {
+    "nome": "Dona Neide",
+    "apelido": "A Vizinha Fofoqueira",
+    "papel": "Sabe de tudo antes de todo mundo e espalha a notícia.",
+    "pele": "#f4cdb0",
+    "bochecha": "#f2909a",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "cacheado_curto",
+      "cor": "#a8405e",
+      "sombra": "#80304a"
+    },
+    "acessorios": {
+      "bobes": {
+        "cores": [
+          "#f2a0b8",
+          "#7fd3f7",
+          "#f2e24a",
+          "#a8e07a"
+        ]
+      },
+      "perolas": {
+        "cor": "#fbf5e8"
+      }
+    },
+    "corpo": {
+      "largura": 1.08,
+      "barriga": true
+    },
+    "assinatura": "#9a5ab8",
+    "assinatura2": "#f2a0b8",
+    "altura": 0.94,
+    "pose_padrao": "maos_na_cintura",
+    "item_marca": "celular",
+    "roupa_padrao": {
+      "tunica": {
+        "cor": "#9a5ab8",
+        "comprimento": "media",
+        "estampa": "chita",
+        "corEstampa": "#f2a0b8"
+      },
+      "botas": {
+        "cor": "#f2a0b8",
+        "cano": "chinelo"
+      },
+      "item": {
+        "tipo": "celular"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "bobes no cabelo e celular na mão em qualquer ocasião (só o chapéu esconde os bobes)",
+      "guerreiro": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "mago": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "ladino": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "bardo": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "clerigo": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "arqueiro": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "realeza": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "pirata": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "aldeao": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "cidade": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "pijama": {
+        "item": {
+          "tipo": "celular"
+        },
+        "camisa": null,
+        "calca": null,
+        "tunica": {
+          "cor": "#f6d0e0",
+          "comprimento": "longa",
+          "babado": "#fbf5e8"
+        },
+        "chapeu": null,
+        "botas": {
+          "cor": "#f2a0b8",
+          "cano": "pantufa"
+        }
+      },
+      "exercicio": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "festa_junina": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "praia": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "inverno": {
+        "item": {
+          "tipo": "celular"
+        }
+      },
+      "gala": {
+        "item": {
+          "tipo": "celular"
+        },
+        "camisa": null,
+        "calca": null,
+        "gravata": null,
+        "tunica": {
+          "cor": "#9a5ab8",
+          "comprimento": "longa",
+          "babado": "#f2a0b8"
+        },
+        "chapeu": null,
+        "botas": {
+          "cor": "#1c1c22",
+          "cano": "baixo"
+        }
+      },
+      "chef": {
+        "item": {
+          "tipo": "celular"
+        }
+      }
+    }
+  },
+  "seu_ze": {
+    "nome": "Seu Zé",
+    "apelido": "O Padeiro",
+    "papel": "Dono da padaria da esquina; o pão dele é a moeda oficial de algumas leis.",
+    "pele": "#d9a57a",
+    "bochecha": "#e88a6a",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "careca",
+      "cor": "#cfcfcf",
+      "sombra": "#a8a8a8"
+    },
+    "acessorios": {
+      "barba": {
+        "cor": "#d8d8d8"
+      },
+      "bigode": {
+        "cor": "#e8e8e8",
+        "tipo": "cheio"
+      }
+    },
+    "corpo": {
+      "largura": 1.18,
+      "barriga": true,
+      "rosto": 1.06
+    },
+    "assinatura": "#c8955a",
+    "assinatura2": "#fbf5e8",
+    "altura": 0.97,
+    "pose_padrao": "parado",
+    "item_marca": "pao",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#fbf5e8",
+        "manga": "curta",
+        "gola": "redonda"
+      },
+      "avental": {
+        "cor": "#e8dcc8",
+        "bolso": "#d8c8a8",
+        "emblemaForma": "flor",
+        "emblema": "#c8955a"
+      },
+      "calca": {
+        "cor": "#6a6a76"
+      },
+      "botas": {
+        "cor": "#5a3420",
+        "cano": "baixo"
+      },
+      "chapeu": {
+        "tipo": "chef",
+        "cor": "#fbf5e8"
+      },
+      "item": {
+        "tipo": "pao"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "sempre com um pão na mão, de onde menos se espera",
+      "guerreiro": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "mago": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "ladino": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "bardo": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "clerigo": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "arqueiro": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "realeza": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "pirata": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "aldeao": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "cidade": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "pijama": {
+        "item": {
+          "tipo": "pao"
+        },
+        "chapeu": {
+          "tipo": "touca",
+          "cor": "#c8955a",
+          "pompom": "#fbf5e8"
+        }
+      },
+      "exercicio": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "festa_junina": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "praia": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "inverno": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "gala": {
+        "item": {
+          "tipo": "pao"
+        }
+      },
+      "chef": {
+        "item": {
+          "tipo": "pao"
+        },
+        "avental": {
+          "cor": "#c8955a"
+        }
+      }
+    }
+  },
+  "vo_cida": {
+    "nome": "Vó Cida",
+    "apelido": "A Avó de Todo Mundo",
+    "papel": "Conselheira da turma; ninguém discute com ela (nem o prefeito).",
+    "pele": "#f2d0b8",
+    "bochecha": "#f2a0a8",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "coque",
+      "cor": "#e2e2e2",
+      "sombra": "#b8b8b8"
+    },
+    "acessorios": {
+      "oculos": {
+        "cor": "#a8683a",
+        "sempre": true
+      },
+      "rugas": true,
+      "perolas": {
+        "cor": "#fbf5e8"
+      }
+    },
+    "corpo": {
+      "largura": 1.04
+    },
+    "assinatura": "#b88ac8",
+    "assinatura2": "#6a9a7a",
+    "altura": 0.88,
+    "pose_padrao": "parado",
+    "item_marca": "bengala",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#fbf5e8",
+        "manga": "longa"
+      },
+      "colete": {
+        "cor": "#b88ac8",
+        "borda": "#9a6aaa"
+      },
+      "saia": {
+        "cor": "#6a9a7a"
+      },
+      "botas": {
+        "cor": "#8a5530",
+        "cano": "baixo"
+      },
+      "item": {
+        "tipo": "bengala"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "lilás e verde-sálvia, colete de tricô, bengala quando sai de casa",
+      "cidade": {
+        "item": {
+          "tipo": "bengala"
+        },
+        "colete": {
+          "cor": "#b88ac8"
+        }
+      },
+      "pijama": {
+        "camisa": null,
+        "calca": null,
+        "tunica": {
+          "cor": "#f6e0f0",
+          "comprimento": "longa",
+          "babado": "#fbf5e8"
+        },
+        "chapeu": {
+          "tipo": "touca",
+          "cor": "#b88ac8",
+          "pompom": "#fbf5e8"
+        },
+        "item": {
+          "tipo": "caneca"
+        }
+      },
+      "festa_junina": {
+        "saia": {
+          "cor": "#e8495f",
+          "estampa": "chita",
+          "corEstampa": "#f2e24a",
+          "babado": "#fbf5e8"
+        },
+        "calca": null
+      },
+      "praia": {
+        "shorts": null,
+        "saia": {
+          "cor": "#6a9a7a"
+        }
+      },
+      "inverno": {
+        "item": {
+          "tipo": "bengala"
+        },
+        "colete": {
+          "cor": "#b88ac8"
+        }
+      },
+      "gala": {
+        "camisa": null,
+        "calca": null,
+        "gravata": null,
+        "chapeu": null,
+        "tunica": {
+          "cor": "#b88ac8",
+          "comprimento": "longa",
+          "babado": "#fbf5e8"
+        },
+        "item": {
+          "tipo": "taca"
+        }
+      }
+    }
+  },
+  "juiza": {
+    "nome": "Dra. Hortência",
+    "apelido": "A Juíza",
+    "papel": "Julga as leis absurdas no tribunal (e às vezes concorda com elas).",
+    "pele": "#c98e66",
+    "bochecha": "#d8786a",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "coque",
+      "cor": "#2a1a12",
+      "sombra": "#1a0f09"
+    },
+    "acessorios": {
+      "oculos": {
+        "tipo": "meia_lua",
+        "cor": "#e8b62e",
+        "sempre": true
+      },
+      "brincos": {
+        "cor": "#e8b62e"
+      }
+    },
+    "assinatura": "#1c1c22",
+    "assinatura2": "#e8b62e",
+    "altura": 1.06,
+    "pose_padrao": "segurando",
+    "item_marca": "martelo",
+    "roupa_padrao": {
+      "tunica": {
+        "cor": "#1c1c22",
+        "comprimento": "longa"
+      },
+      "jabot": {
+        "cor": "#fbf5e8"
+      },
+      "botas": {
+        "cor": "#1c1c22",
+        "cano": "baixo"
+      },
+      "item": {
+        "tipo": "martelo"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "o martelo vai junto para todo lugar: ela decide até a fila do churrasco",
+      "guerreiro": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "mago": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "ladino": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "bardo": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "clerigo": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "arqueiro": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "realeza": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "pirata": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "aldeao": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "cidade": {
+        "item": {
+          "tipo": "martelo"
+        },
+        "jabot": {
+          "cor": "#fbf5e8"
+        }
+      },
+      "pijama": {
+        "item": {
+          "tipo": "martelo"
+        },
+        "jabot": {
+          "cor": "#fbf5e8"
+        },
+        "chapeu": {
+          "tipo": "mascara_dormir",
+          "cor": "#1c1c22"
+        }
+      },
+      "exercicio": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "festa_junina": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "praia": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "inverno": {
+        "item": {
+          "tipo": "martelo"
+        }
+      },
+      "gala": {
+        "item": {
+          "tipo": "martelo"
+        },
+        "jabot": {
+          "cor": "#fbf5e8"
+        }
+      },
+      "chef": {
+        "item": {
+          "tipo": "martelo"
+        }
+      }
+    }
+  },
+  "tuca": {
+    "nome": "Tuca",
+    "apelido": "A Criança Curiosa",
+    "papel": "Pergunta o que ninguém tem coragem (\"mas por quê?\") e desmonta a lei.",
+    "pele": "#f6d3b3",
+    "bochecha": "#f2898f",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "maria_chiquinha",
+      "cor": "#c85a2a",
+      "sombra": "#9a4220"
+    },
+    "acessorios": {
+      "sardas": {
+        "cor": "#c8784a"
+      }
+    },
+    "corpo": {
+      "rosto": 1.04
+    },
+    "assinatura": "#3a9ad9",
+    "assinatura2": "#f2c94c",
+    "altura": 0.74,
+    "pose_padrao": "acenando",
+    "item_marca": "pirulito",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#f2c94c",
+        "manga": "curta",
+        "listras": "#e8495f"
+      },
+      "calca": {
+        "cor": "#3a9ad9"
+      },
+      "suspensorio": {
+        "cor": "#3a9ad9",
+        "botao": "#f2c94c"
+      },
+      "botas": {
+        "cor": "#e8495f",
+        "cano": "tenis",
+        "sola": "#fbf5e8"
+      },
+      "item": {
+        "tipo": "pirulito"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "ruiva de marias-chiquinhas, sardas, pirulito; pijama de ursinho",
+      "cidade": {
+        "item": {
+          "tipo": "pirulito"
+        },
+        "suspensorio": {
+          "cor": "#3a9ad9",
+          "botao": "#f2c94c"
+        }
+      },
+      "pijama": {
+        "camisa": {
+          "cor": "#c9a06a",
+          "manga": "longa",
+          "listras": null
+        },
+        "calca": {
+          "cor": "#c9a06a",
+          "listras": null
+        },
+        "chapeu": null,
+        "capuz": {
+          "cor": "#c9a06a",
+          "orelhas": "urso",
+          "dentro": "#f2c4a0"
+        },
+        "botas": {
+          "cor": "#c9a06a",
+          "cano": "pantufa"
+        },
+        "item": {
+          "tipo": "ursinho"
+        }
+      },
+      "praia": {
+        "item": {
+          "tipo": "pirulito",
+          "cor": "#7fd3f7"
+        }
+      },
+      "inverno": {
+        "item": {
+          "tipo": "pirulito"
+        }
+      }
+    }
+  },
+  "entregador": {
+    "nome": "Biel",
+    "apelido": "O Entregador",
+    "papel": "Entrega qualquer coisa, a qualquer hora, em qualquer cenário (até no castelo).",
+    "pele": "#8a5a3a",
+    "bochecha": "#b8684a",
+    "olhos": "#1a100a",
+    "cabelo": {
+      "estilo": "cacheado_curto",
+      "cor": "#1a120c",
+      "sombra": "#0e0905"
+    },
+    "acessorios": {
+      "barba": {
+        "cor": "#1a120c",
+        "tipo": "cavanhaque"
+      }
+    },
+    "assinatura": "#e8392f",
+    "assinatura2": "#f2c94c",
+    "altura": 1.02,
+    "pose_padrao": "segurando",
+    "item_marca": "caixa",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#e8392f",
+        "manga": "longa",
+        "gola": "alta",
+        "botoes": "#f2c94c"
+      },
+      "calca": {
+        "cor": "#2f3a4a"
+      },
+      "botas": {
+        "cor": "#fbf5e8",
+        "cano": "tenis",
+        "sola": "#e8392f"
+      },
+      "chapeu": {
+        "tipo": "bone",
+        "cor": "#e8392f"
+      },
+      "mochila": {
+        "cor": "#e8392f",
+        "faixa": "#f2c94c",
+        "emblemaForma": "raio",
+        "emblema": "#f2c94c"
+      },
+      "item": {
+        "tipo": "caixa"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "a mochila térmica vai junto em qualquer roupa: entrega de pijama, de armadura, de gala",
+      "guerreiro": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "mago": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "ladino": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "bardo": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "clerigo": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "arqueiro": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "realeza": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "pirata": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "aldeao": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "cidade": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "pijama": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "exercicio": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "festa_junina": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "praia": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "inverno": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "gala": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      },
+      "chef": {
+        "mochila": {
+          "cor": "#e8392f",
+          "faixa": "#f2c94c",
+          "emblemaForma": "raio",
+          "emblema": "#f2c94c"
+        },
+        "item": {
+          "tipo": "caixa"
+        }
+      }
+    }
+  }
+}

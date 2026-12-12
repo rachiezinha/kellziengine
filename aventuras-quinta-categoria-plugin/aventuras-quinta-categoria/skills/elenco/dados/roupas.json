@@ -1,0 +1,502 @@
+{
+  "_como_usar": "Roupas trocáveis. Qualquer personagem veste qualquer roupa. '@assinatura' e '@assinatura2' = cores do personagem; '@pele' = pele dele. Camadas possíveis: camisa, colete, tunica, saia, calca, shorts, meias, botas, cinto, gravata, capa, capuz, chapeu, armadura, ombreiras, luvas, bolsa, colar, item, item2. Para criar uma roupa nova, copie uma daqui e mude.",
+  "padrao": {
+    "_descricao": "A roupa de série de cada personagem (vem de personagens.json)."
+  },
+  "guerreiro": {
+    "_descricao": "Armadura de metal, espada e escudo.",
+    "camisa": {
+      "cor": "#3a2e2a",
+      "manga": "longa"
+    },
+    "armadura": {
+      "cor": "#b9c0c9",
+      "sombra": "#8a93a0",
+      "detalhe": "@assinatura"
+    },
+    "ombreiras": {
+      "cor": "#b9c0c9",
+      "sombra": "#8a93a0"
+    },
+    "cinto": {
+      "cor": "#4a2e1e",
+      "fivela": "#e8b62e"
+    },
+    "calca": {
+      "cor": "#4a3b33"
+    },
+    "luvas": {
+      "cor": "#6b3f22"
+    },
+    "botas": {
+      "cor": "#5a3a22",
+      "cano": "alto"
+    },
+    "chapeu": {
+      "tipo": "capacete",
+      "cor": "#b9c0c9",
+      "sombra": "#8a93a0",
+      "pluma": "@assinatura"
+    },
+    "item": {
+      "tipo": "espada"
+    },
+    "item2": {
+      "tipo": "escudo",
+      "cor": "@assinatura",
+      "emblema": "#e8b62e"
+    }
+  },
+  "mago": {
+    "_descricao": "Túnica longa, chapéu pontudo e cajado.",
+    "camisa": {
+      "cor": "@assinatura",
+      "manga": "longa"
+    },
+    "tunica": {
+      "cor": "@assinatura",
+      "comprimento": "longa",
+      "borda": "#e8b62e"
+    },
+    "cinto": {
+      "cor": "#3a2618",
+      "fivela": "#e8b62e"
+    },
+    "botas": {
+      "cor": "#3a2618",
+      "cano": "baixo"
+    },
+    "chapeu": {
+      "tipo": "bruxa",
+      "cor": "@assinatura",
+      "faixa": "#3a2618",
+      "emblema": "#f2c94c"
+    },
+    "item": {
+      "tipo": "cajado",
+      "cor": "#7fd3f7"
+    }
+  },
+  "ladino": {
+    "_descricao": "Capuz, couro e adaga.",
+    "camisa": {
+      "cor": "#3d3a35",
+      "manga": "longa"
+    },
+    "colete": {
+      "cor": "#6b4a2e"
+    },
+    "cinto": {
+      "cor": "#3a2618",
+      "fivela": "#b9c0c9"
+    },
+    "calca": {
+      "cor": "#2f2c2a"
+    },
+    "luvas": {
+      "cor": "#3a2618"
+    },
+    "botas": {
+      "cor": "#3a2618",
+      "cano": "alto"
+    },
+    "capa": {
+      "cor": "#2f4a3a",
+      "borda": "#24382c",
+      "fecho": "#b9c0c9"
+    },
+    "capuz": {
+      "cor": "#2f4a3a",
+      "sombra": "#24382c"
+    },
+    "item": {
+      "tipo": "adaga"
+    }
+  },
+  "bardo": {
+    "_descricao": "Boina com pena, colete colorido e alaúde.",
+    "camisa": {
+      "cor": "#f7ead2",
+      "manga": "bufante"
+    },
+    "colete": {
+      "cor": "@assinatura"
+    },
+    "cinto": {
+      "cor": "#5a3a22",
+      "fivela": "#e8b62e"
+    },
+    "calca": {
+      "cor": "@assinatura2"
+    },
+    "botas": {
+      "cor": "#5a3420",
+      "cano": "alto"
+    },
+    "chapeu": {
+      "tipo": "boina",
+      "cor": "@assinatura",
+      "pena": "#f2c94c"
+    },
+    "item": {
+      "tipo": "alaude"
+    }
+  },
+  "clerigo": {
+    "_descricao": "Túnica branca com detalhes dourados e cajado sagrado.",
+    "camisa": {
+      "cor": "#fbf5e8",
+      "manga": "longa"
+    },
+    "tunica": {
+      "cor": "#fbf5e8",
+      "comprimento": "longa",
+      "borda": "#e8b62e"
+    },
+    "cinto": {
+      "cor": "@assinatura",
+      "fivela": "#e8b62e"
+    },
+    "colar": {
+      "cor": "#e8b62e"
+    },
+    "botas": {
+      "cor": "#8a6a48",
+      "cano": "baixo"
+    },
+    "capa": {
+      "cor": "@assinatura",
+      "borda": "#e8b62e",
+      "fecho": "#e8b62e"
+    },
+    "item": {
+      "tipo": "cetro",
+      "cor": "#f2c94c"
+    }
+  },
+  "arqueiro": {
+    "_descricao": "Túnica verde curta, capuz e arco.",
+    "camisa": {
+      "cor": "#e9dcbc",
+      "manga": "longa"
+    },
+    "tunica": {
+      "cor": "#4f7a3a",
+      "comprimento": "curta",
+      "borda": "#3a5a2a"
+    },
+    "cinto": {
+      "cor": "#5a3a22",
+      "fivela": "#e8b62e"
+    },
+    "calca": {
+      "cor": "#5b4a35"
+    },
+    "luvas": {
+      "cor": "#6b3f22"
+    },
+    "botas": {
+      "cor": "#5a3a22",
+      "cano": "alto"
+    },
+    "capuz": {
+      "cor": "#4f7a3a",
+      "sombra": "#3a5a2a"
+    },
+    "item": {
+      "tipo": "arco"
+    }
+  },
+  "realeza": {
+    "_descricao": "Manto vermelho com arminho, coroa e cetro.",
+    "camisa": {
+      "cor": "#fbf5e8",
+      "manga": "bufante"
+    },
+    "tunica": {
+      "cor": "@assinatura",
+      "comprimento": "longa",
+      "borda": "#e8b62e"
+    },
+    "cinto": {
+      "cor": "#e8b62e",
+      "fivela": "#c0392b"
+    },
+    "botas": {
+      "cor": "#5a3420",
+      "cano": "baixo"
+    },
+    "capa": {
+      "cor": "#b8302c",
+      "borda": "#fbf5e8",
+      "fecho": "#e8b62e",
+      "estampa": "arminho"
+    },
+    "chapeu": {
+      "tipo": "coroa",
+      "cor": "#f2c94c",
+      "joia": "#c0392b"
+    },
+    "item": {
+      "tipo": "cetro",
+      "cor": "#c0392b"
+    }
+  },
+  "pirata": {
+    "_descricao": "Chapéu de três pontas, faixa e sabre.",
+    "camisa": {
+      "cor": "#f7ead2",
+      "manga": "bufante"
+    },
+    "colete": {
+      "cor": "#2f2c2a"
+    },
+    "cinto": {
+      "cor": "@assinatura",
+      "fivela": "#e8b62e"
+    },
+    "calca": {
+      "cor": "#3a4a6a"
+    },
+    "botas": {
+      "cor": "#2a1c14",
+      "cano": "alto"
+    },
+    "chapeu": {
+      "tipo": "tricornio",
+      "cor": "#2a1c14",
+      "emblema": "#fbf5e8"
+    },
+    "item": {
+      "tipo": "espada",
+      "curva": true
+    }
+  },
+  "aldeao": {
+    "_descricao": "Roupa simples de vilarejo (figurante ou disfarce).",
+    "camisa": {
+      "cor": "#e9dcbc",
+      "manga": "longa_dobrada"
+    },
+    "colete": {
+      "cor": "#8a6a48"
+    },
+    "cinto": {
+      "cor": "#5a3a22",
+      "fivela": "#8a6a48"
+    },
+    "calca": {
+      "cor": "#6b5a45"
+    },
+    "botas": {
+      "cor": "#5a3a22",
+      "cano": "baixo"
+    }
+  },
+  "cidade": {
+    "_descricao": "Roupa moderna do dia a dia, para as histórias passadas na cidade de hoje.",
+    "camisa": {
+      "cor": "@assinatura",
+      "manga": "curta",
+      "gola": "redonda"
+    },
+    "calca": {
+      "cor": "#3f5f8f"
+    },
+    "botas": {
+      "cor": "#fbf5e8",
+      "cano": "tenis",
+      "sola": "@assinatura2"
+    },
+    "item": {
+      "tipo": "celular"
+    }
+  },
+  "pijama": {
+    "_descricao": "Pijama para cenas em casa: cama, sono, susto de madrugada.",
+    "camisa": {
+      "cor": "#cfe3f2",
+      "manga": "longa",
+      "listras": "#9ec3e0"
+    },
+    "calca": {
+      "cor": "#cfe3f2",
+      "listras": "#9ec3e0"
+    },
+    "botas": {
+      "cor": "#f2b6c0",
+      "cano": "pantufa"
+    },
+    "chapeu": {
+      "tipo": "touca",
+      "cor": "#9ec3e0",
+      "pompom": "#fbf5e8"
+    }
+  },
+  "exercicio": {
+    "_descricao": "Roupa de academia/corrida: regata, shorts, tênis, toalha no pescoço e garrafinha.",
+    "camisa": {
+      "cor": "@assinatura",
+      "manga": "regata",
+      "gola": "redonda"
+    },
+    "shorts": {
+      "cor": "#2f3340",
+      "faixa": "@assinatura2"
+    },
+    "meias": {
+      "cor": "@pele"
+    },
+    "botas": {
+      "cor": "#fbf5e8",
+      "cano": "tenis",
+      "sola": "@assinatura"
+    },
+    "toalha": {
+      "cor": "#fbf5e8",
+      "listra": "@assinatura"
+    },
+    "item": {
+      "tipo": "garrafa",
+      "cor": "#7fd3f7"
+    }
+  },
+  "festa_junina": {
+    "_descricao": "Arraial: camisa xadrez, chapéu de palha com remendo, calça com remendo e milho na mão.",
+    "camisa": {
+      "cor": "@assinatura",
+      "manga": "longa",
+      "gola": "amarrada",
+      "estampa": "xadrez",
+      "corEstampa": "#fbf5e8"
+    },
+    "calca": {
+      "cor": "#4a6fa5",
+      "estampa": "remendo"
+    },
+    "botas": {
+      "cor": "#7a4a2a",
+      "cano": "baixo"
+    },
+    "chapeu": {
+      "tipo": "palha",
+      "cor": "#f0cf7a",
+      "faixa": "@assinatura2",
+      "remendo": "#e8495f"
+    },
+    "item": {
+      "tipo": "milho"
+    }
+  },
+  "praia": {
+    "_descricao": "Dia de praia: regata, bermuda, chinelo, chapéu de praia, óculos de sol e coco.",
+    "camisa": {
+      "cor": "@assinatura",
+      "manga": "regata",
+      "gola": "redonda"
+    },
+    "shorts": {
+      "cor": "@assinatura2"
+    },
+    "meias": {
+      "cor": "@pele"
+    },
+    "botas": {
+      "cor": "@assinatura2",
+      "cano": "chinelo"
+    },
+    "chapeu": {
+      "tipo": "chapeu_praia",
+      "cor": "#f0cf7a",
+      "faixa": "@assinatura"
+    },
+    "oculos_sol": true,
+    "item": {
+      "tipo": "coco"
+    }
+  },
+  "inverno": {
+    "_descricao": "Frio: casaco de manga longa, cachecol, gorro com pompom, botas e caneca quente.",
+    "camisa": {
+      "cor": "@assinatura",
+      "manga": "longa",
+      "gola": "alta",
+      "botoes": "#fbf5e8"
+    },
+    "calca": {
+      "cor": "#3a3f55"
+    },
+    "botas": {
+      "cor": "#6a4630",
+      "cano": "alto"
+    },
+    "cachecol": {
+      "cor": "@assinatura2",
+      "listra": "#fbf5e8"
+    },
+    "chapeu": {
+      "tipo": "gorro",
+      "cor": "@assinatura2",
+      "pompom": "#fbf5e8"
+    },
+    "item": {
+      "tipo": "caneca"
+    }
+  },
+  "gala": {
+    "_descricao": "Festa de gala: paletó com gravata borboleta, cartola e taça.",
+    "camisa": {
+      "cor": "#2a2a36",
+      "manga": "longa",
+      "gola": "paleto",
+      "interna": "#fbf5e8"
+    },
+    "gravata": {
+      "cor": "@assinatura",
+      "tipo": "borboleta"
+    },
+    "calca": {
+      "cor": "#2a2a36"
+    },
+    "botas": {
+      "cor": "#1c1c22",
+      "cano": "baixo"
+    },
+    "chapeu": {
+      "tipo": "cartola",
+      "cor": "#2a2a36",
+      "faixa": "@assinatura"
+    },
+    "item": {
+      "tipo": "taca"
+    }
+  },
+  "chef": {
+    "_descricao": "Na cozinha: dólmã branco, avental, chapéu de chef e colher de pau.",
+    "camisa": {
+      "cor": "#fbf5e8",
+      "manga": "longa",
+      "gola": "redonda",
+      "botoes": "#3b2418"
+    },
+    "avental": {
+      "cor": "@assinatura"
+    },
+    "calca": {
+      "cor": "#3a3f55",
+      "estampa": "xadrez",
+      "corEstampa": "#fbf5e8"
+    },
+    "botas": {
+      "cor": "#2f3340",
+      "cano": "baixo"
+    },
+    "chapeu": {
+      "tipo": "chef",
+      "cor": "#fbf5e8"
+    },
+    "item": {
+      "tipo": "colher"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cenario": "vila",
+  "hora": "tarde",
+  "duracao": 3,
+  "fps": 24,
+  "camera": { "de": { "x": 540, "y": 960, "zoom": 1 }, "para": { "x": 420, "y": 1180, "zoom": 1.35 } },
+  "falas": [{ "id": "penelope", "de": 0.4, "ate": 2.8 }],
+  "personagens": [
+    { "id": "penelope", "x": 380, "y": 1700, "escala": 1.35, "expressao": "feliz", "pose": "apresentando" },
+    { "id": "augusto", "x": 820, "y": 1640, "escala": 1.2, "expressao": "tedio" }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "titulo": "A varinha do iFood",
+  "fps": 24,
+  "planos": [
+    {
+      "cenario": "vila",
+      "hora": "tarde",
+      "camera": {
+        "de": {
+          "x": 540,
+          "y": 1000,
+          "zoom": 1.0
+        },
+        "para": {
+          "x": 540,
+          "y": 1180,
+          "zoom": 1.3
+        }
+      },
+      "personagens": [
+        {
+          "id": "penelope",
+          "x": 540,
+          "y": 1720,
+          "escala": 1.4,
+          "expressao": "feliz",
+          "pose": "apresentando"
+        },
+        {
+          "id": "damiao",
+          "x": 900,
+          "y": 1600,
+          "escala": 1.0,
+          "expressao": "descolado"
+        },
+        {
+          "id": "kenji",
+          "x": 170,
+          "y": 1590,
+          "escala": 1.0,
+          "expressao": "rindo",
+          "roupa": "cidade",
+          "ajustes": {
+            "chapeu": {
+              "tipo": "bone",
+              "cor": "#a8302c"
+            }
+          },
+          "item": "caixa"
+        }
+      ],
+      "falas": [
+        {
+          "id": "penelope",
+          "texto": "Nessa cidade, até varinha mágica vem pelo iFood."
+        }
+      ],
+      "sons": [
+        {
+          "tipo": "whoosh",
+          "em": 0.0,
+          "vol": 0.6
+        }
+      ]
+    },
+    {
+      "cenario": "quarto",
+      "hora": "dia",
+      "camera": {
+        "de": {
+          "x": 640,
+          "y": 1200,
+          "zoom": 1.25
+        },
+        "para": {
+          "x": 640,
+          "y": 1150,
+          "zoom": 1.45
+        }
+      },
+      "personagens": [
+        {
+          "id": "morgana",
+          "x": 640,
+          "y": 1700,
+          "escala": 1.4,
+          "expressao": "maravilhado",
+          "pose": "segurando",
+          "item": "celular"
+        }
+      ],
+      "falas": [
+        {
+          "id": "morgana",
+          "texto": "Varinha lendária, frete grátis… comprei!"
+        }
+      ],
+      "sons": [
+        {
+          "tipo": "pop",
+          "em": 0.1
+        },
+        {
+          "tipo": "ding",
+          "em": "fim0-0.2"
+        }
+      ],
+      "efeitos": [
+        {
+          "tipo": "brilhos",
+          "em": "fim0-0.2",
+          "x": 700,
+          "y": 1000
+        }
+      ]
+    },
+    {
+      "cenario": "casa",
+      "hora": "dia",
+      "personagens": [
+        {
+          "id": "kenji",
+          "x": 300,
+          "y": 1700,
+          "escala": 1.3,
+          "expressao": "rindo",
+          "roupa": "cidade",
+          "ajustes": {
+            "chapeu": {
+              "tipo": "bone",
+              "cor": "#a8302c"
+            }
+          },
+          "item": "caixa",
+          "pose": "segurando"
+        },
+        {
+          "id": "morgana",
+          "x": 780,
+          "y": 1680,
+          "escala": 1.3,
+          "expressao": "surpreso"
+        }
+      ],
+      "falas": [
+        {
+          "id": "kenji",
+          "texto": "Entrega da Morgana! Chegou voando.",
+          "pausa": 0.3
+        },
+        {
+          "id": "morgana",
+          "texto": "Já? Pedi faz dez segundos!",
+          "expressao": "maravilhado"
+        }
+      ],
+      "mudancas": [
+        {
+          "id": "kenji",
+          "em": "fim0",
+          "item": null,
+          "pose": "maos_na_cintura"
+        },
+        {
+          "id": "morgana",
+          "em": "fim0",
+          "item": "caixa",
+          "pose": "segurando"
+        }
+      ],
+      "sons": [
+        {
+          "tipo": "campainha",
+          "em": 0.0
+        },
+        {
+          "tipo": "pop",
+          "em": "fim0"
+        }
+      ]
+    },
+    {
+      "cenario": "casa",
+      "hora": "dia",
+      "camera": {
+        "de": {
+          "x": 540,
+          "y": 1180,
+          "zoom": 1.15
+        },
+        "para": {
+          "x": 560,
+          "y": 1160,
+          "zoom": 1.3
+        }
+      },
+      "personagens": [
+        {
+          "id": "augusto",
+          "x": 300,
+          "y": 1700,
+          "escala": 1.3,
+          "expressao": "confuso",
+          "pose": "pensando",
+          "item": "livro"
+        },
+        {
+          "id": "kenji",
+          "x": 780,
+          "y": 1690,
+          "escala": 1.3,
+          "expressao": "envergonhado",
+          "roupa": "cidade",
+          "ajustes": {
+            "chapeu": {
+              "tipo": "bone",
+              "cor": "#a8302c"
+            }
+          },
+          "item": null,
+          "pose": "facepalm"
+        }
+      ],
+      "falas": [
+        {
+          "id": "augusto",
+          "texto": "Kenji?! Por que você tá entregando iFood?"
+        },
+        {
+          "id": "kenji",
+          "texto": "Quebrei a taverna de novo… agora pago em entregas!",
+          "expressao": "rindo",
+          "pose": "comemorando"
+        }
+      ],
+      "sons": [
+        {
+          "tipo": "pop",
+          "em": "f1"
+        }
+      ]
+    },
+    {
+      "cenario": "casa",
+      "hora": "dia",
+      "personagens": [
+        {
+          "id": "morgana",
+          "x": 300,
+          "y": 1700,
+          "escala": 1.3,
+          "expressao": "determinado",
+          "pose": "apontando",
+          "item": "varinha"
+        },
+        {
+          "id": "augusto",
+          "x": 790,
+          "y": 1680,
+          "escala": 1.3,
+          "expressao": "tedio",
+          "pose": "segurando",
+          "item": "livro"
+        }
+      ],
+      "falas": [
+        {
+          "id": "morgana",
+          "texto": "ABRACADABRA!",
+          "falado": "Abracadabra!"
+        },
+        {
+          "id": "augusto",
+          "texto": "Minha prova do concurso é AMANHÃ!",
+          "pausa": 0.7,
+          "expressao": "gritando",
+          "pose": "assustado",
+          "falado": "Minha prova do concurso é amanhã!"
+        }
+      ],
+      "mudancas": [
+        {
+          "id": "augusto",
+          "em": "fim0+0.35",
+          "roupa": "pijama",
+          "expressao": "tonto",
+          "item": null,
+          "pose": "parado"
+        }
+      ],
+      "efeitos": [
+        {
+          "tipo": "brilhos",
+          "em": "fim0",
+          "x": 760,
+          "y": 1250
+        },
+        {
+          "tipo": "flash",
+          "em": "fim0+0.35"
+        },
+        {
+          "tipo": "tremor",
+          "em": "fim0+0.35",
+          "dur": 0.6
+        }
+      ],
+      "sons": [
+        {
+          "tipo": "magia",
+          "em": "fim0-0.3"
+        },
+        {
+          "tipo": "boom",
+          "em": "fim0+0.35"
+        }
+      ]
+    },
+    {
+      "cenario": "casa",
+      "hora": "dia",
+      "camera": {
+        "de": {
+          "x": 420,
+          "y": 1200,
+          "zoom": 1.2
+        },
+        "para": {
+          "x": 540,
+          "y": 1200,
+          "zoom": 1.2
+        }
+      },
+      "personagens": [
+        {
+          "id": "morgana",
+          "x": 330,
+          "y": 1700,
+          "escala": 1.3,
+          "expressao": "envergonhado",
+          "item": "varinha"
+        },
+        {
+          "id": "kenji",
+          "x": 790,
+          "y": 1690,
+          "escala": 1.3,
+          "expressao": "rindo",
+          "roupa": "cidade",
+          "ajustes": {
+            "chapeu": {
+              "tipo": "bone",
+              "cor": "#a8302c"
+            }
+          },
+          "item": null,
+          "pose": "maos_na_cintura"
+        }
+      ],
+      "falas": [
+        {
+          "id": "morgana",
+          "texto": "Era a versão genérica…"
+        },
+        {
+          "id": "kenji",
+          "texto": "Avalia com cinco estrelas?",
+          "pose": "comemorando"
+        }
+      ],
+      "efeitos": [
+        {
+          "tipo": "avaliacao",
+          "em": "fim1+0.1",
+          "nota": 1
+        }
+      ],
+      "sons": [
+        {
+          "tipo": "estrela",
+          "em": "fim1+0.45"
+        },
+        {
+          "tipo": "womp",
+          "em": "fim1+0.7",
+          "vol": 0.7
+        }
+      ],
+      "sobra": 1.5
+    },
+    {
+      "cenario": "vila",
+      "hora": "noite",
+      "camera": {
+        "de": {
+          "x": 540,
+          "y": 1150,
+          "zoom": 1.25
+        },
+        "para": {
+          "x": 540,
+          "y": 1180,
+          "zoom": 1.4
+        }
+      },
+      "personagens": [
+        {
+          "id": "penelope",
+          "x": 540,
+          "y": 1720,
+          "escala": 1.4,
+          "expressao": "rindo",
+          "pose": "parado"
+        }
+      ],
+      "falas": [
+        {
+          "id": "penelope",
+          "texto": "E ainda chegou sem o molho."
+        }
+      ]
+    },
+    {
+      "tipo": "cartela",
+      "duracao": 2.0,
+      "falas": [],
+      "subtitulo": "episódio de teste"
+    }
+  ]
+}

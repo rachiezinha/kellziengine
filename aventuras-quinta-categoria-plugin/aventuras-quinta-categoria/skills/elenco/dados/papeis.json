@@ -1,0 +1,10 @@
+{
+  "_como_usar": "Quem faz o quê nas histórias da Cidade Absurda. Troque à vontade; a skill lê isto antes de escalar o elenco.",
+  "narrador": "penelope",
+  "familia_que_sofre": "augusto",
+  "quem_vira_o_jogo": "penelope",
+  "figurantes_dos_exemplos": ["kenji", "morgana", "damiao"],
+  "autoridade_da_lei": { "personagem": "kenji", "roupa": "realeza", "obs": "o prefeito/rei que inventa a lei absurda" },
+  "cenario_padrao": "vila",
+  "roupa_padrao_do_episodio": "padrao"
+}

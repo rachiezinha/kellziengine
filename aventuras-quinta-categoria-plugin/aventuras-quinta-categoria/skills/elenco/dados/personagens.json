@@ -1,0 +1,2290 @@
+{
+  "_como_usar": "Elenco fixo do projeto 'Aventuras de Quinta Categoria'. Cada personagem tem corpo fixo (pele, cabelo, acessórios de marca) e uma roupa padrão. Qualquer roupa de roupas.json pode ser vestida por cima; as cores '@assinatura' e '@assinatura2' das roupas viram a cor de cada personagem. 'ajustes_de_roupa' muda uma roupa só para esse personagem. 'corpo' muda o tipo físico: largura (1 = normal), barriga (true/false), rosto (largura do rosto).",
+  "penelope": {
+    "nome": "Penélope",
+    "apelido": "A Cronista",
+    "pele": "#f6d3b3",
+    "bochecha": "#f2898f",
+    "olhos": "#2b1a14",
+    "cabelo": {
+      "estilo": "cacheado_longo",
+      "cor": "#4a2a1c",
+      "sombra": "#36190f"
+    },
+    "acessorios": {
+      "laco": {
+        "cor": "#f07a8a",
+        "sombra": "#d65a6c"
+      },
+      "brincos": {
+        "cor": "#f2b630"
+      }
+    },
+    "assinatura": "#e46f82",
+    "assinatura2": "#8e2a2e",
+    "altura": 1.0,
+    "pose_padrao": "parado",
+    "item_marca": "livro",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#f7ead2",
+        "manga": "bufante"
+      },
+      "colete": {
+        "cor": "#8e2a2e"
+      },
+      "saia": {
+        "cor": "#e46f82",
+        "estampa": "flor",
+        "corEstampa": "#8e2a2e",
+        "borda": "#c9536a"
+      },
+      "meias": {
+        "cor": "#f6d3b3"
+      },
+      "botas": {
+        "cor": "#5a3420",
+        "cano": "alto"
+      },
+      "bolsa": {
+        "cor": "#8a5530",
+        "lado": "dir"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "fofinha e romântica: rosa, corações, laço sempre à mostra, saia no lugar da calça",
+      "guerreiro": {
+        "armadura": {
+          "cor": "#f3d6dc",
+          "sombra": "#d9a9b4",
+          "detalhe": "#e46f82",
+          "emblema": "coracao",
+          "borda": "#f2c94c"
+        },
+        "ombreiras": {
+          "cor": "#f3d6dc",
+          "sombra": "#d9a9b4",
+          "borda": "#f2c94c"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#f4a6b8",
+          "borda": "#e46f82",
+          "estampa": "coracao",
+          "corEstampa": "#fbf5e8"
+        },
+        "meias": {
+          "cor": "#fbf5e8"
+        },
+        "botas": {
+          "cor": "#e46f82",
+          "laco": "#fbf5e8"
+        },
+        "luvas": {
+          "cor": "#fbf5e8"
+        },
+        "chapeu": {
+          "tipo": "tiara_flores",
+          "cor": "#f4a6b8",
+          "cor2": "#fbf5e8"
+        },
+        "item": {
+          "tipo": "espada"
+        },
+        "item2": {
+          "tipo": "escudo",
+          "cor": "#f4a6b8",
+          "emblemaForma": "coracao",
+          "emblema": "#e46f82",
+          "borda": "#f2c94c"
+        }
+      },
+      "mago": {
+        "camisa": {
+          "cor": "#fbf5e8",
+          "manga": "bufante"
+        },
+        "tunica": {
+          "cor": "#f4a6b8",
+          "comprimento": "longa",
+          "borda": "#fbf5e8",
+          "estampa": "coracao",
+          "corEstampa": "#e46f82"
+        },
+        "cinto": {
+          "cor": "#e46f82",
+          "fivela": "#f2c94c"
+        },
+        "chapeu": {
+          "tipo": "bruxa",
+          "cor": "#f4a6b8",
+          "faixa": "#e46f82",
+          "emblema": "#fbf5e8",
+          "emblemaForma": "coracao",
+          "laco": "#e46f82",
+          "manterLaco": false
+        },
+        "botas": {
+          "cor": "#e46f82",
+          "cano": "baixo"
+        },
+        "item": {
+          "tipo": "cajado",
+          "topo": "coracao",
+          "cor": "#f07a8a"
+        }
+      },
+      "ladino": {
+        "camisa": {
+          "cor": "#fbf5e8",
+          "manga": "bufante"
+        },
+        "colete": {
+          "cor": "#8e2a2e",
+          "estampa": "coracao",
+          "corEstampa": "#f4a6b8"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#5a2a36",
+          "borda": "#8e2a2e"
+        },
+        "meias": {
+          "cor": "#f4a6b8"
+        },
+        "capa": {
+          "cor": "#8e2a2e",
+          "borda": "#f4a6b8",
+          "fecho": "#f2c94c"
+        },
+        "capuz": {
+          "cor": "#8e2a2e",
+          "borda": "#f4a6b8",
+          "emblemaForma": "coracao",
+          "emblema": "#f4a6b8"
+        },
+        "botas": {
+          "cor": "#5a2a36"
+        },
+        "luvas": {
+          "cor": "#fbf5e8"
+        }
+      },
+      "arqueiro": {
+        "camisa": {
+          "cor": "#fbf5e8",
+          "manga": "bufante"
+        },
+        "tunica": {
+          "cor": "#f4a6b8",
+          "comprimento": "curta",
+          "borda": "#e46f82",
+          "estampa": "flor",
+          "corEstampa": "#fbf5e8"
+        },
+        "calca": null,
+        "meias": {
+          "cor": "#fbf5e8"
+        },
+        "capuz": null,
+        "chapeu": {
+          "tipo": "tiara_flores",
+          "cor": "#e46f82",
+          "cor2": "#fbf5e8"
+        },
+        "botas": {
+          "cor": "#8a5530",
+          "laco": "#e46f82"
+        },
+        "luvas": null,
+        "item": {
+          "tipo": "arco",
+          "cor": "#e46f82",
+          "enfeite": "coracao",
+          "corEnfeite": "#fbf5e8"
+        }
+      },
+      "bardo": {
+        "colete": {
+          "cor": "#f4a6b8",
+          "borda": "#e46f82",
+          "estampa": "coracao",
+          "corEstampa": "#fbf5e8"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#8e2a2e",
+          "estampa": "flor",
+          "corEstampa": "#f4a6b8",
+          "borda": "#e46f82"
+        },
+        "meias": {
+          "cor": "#fbf5e8"
+        },
+        "chapeu": {
+          "tipo": "boina",
+          "cor": "#e46f82",
+          "pena": "#fbf5e8",
+          "laco": "#f4a6b8"
+        },
+        "botas": {
+          "cor": "#8e2a2e",
+          "laco": "#f4a6b8"
+        },
+        "item": {
+          "tipo": "alaude",
+          "cor": "#f4a6b8",
+          "enfeite": "coracao",
+          "corEnfeite": "#e46f82"
+        }
+      },
+      "clerigo": {
+        "tunica": {
+          "cor": "#fbf5e8",
+          "comprimento": "longa",
+          "borda": "#f4a6b8",
+          "estampa": "coracao",
+          "corEstampa": "#f4a6b8"
+        },
+        "capa": {
+          "cor": "#f4a6b8",
+          "borda": "#fbf5e8",
+          "fecho": "#f2c94c"
+        },
+        "cinto": {
+          "cor": "#e46f82",
+          "fivela": "#f2c94c"
+        },
+        "colar": {
+          "cor": "#e46f82"
+        },
+        "chapeu": {
+          "tipo": "tiara_flores",
+          "cor": "#f4a6b8",
+          "cor2": "#fbf5e8"
+        },
+        "item": {
+          "tipo": "cetro",
+          "topo": "coracao",
+          "cor": "#f07a8a"
+        }
+      },
+      "realeza": {
+        "camisa": {
+          "cor": "#fbf5e8",
+          "manga": "bufante"
+        },
+        "tunica": {
+          "cor": "#f4a6b8",
+          "comprimento": "longa",
+          "borda": "#f2c94c",
+          "estampa": "coracao",
+          "corEstampa": "#fbf5e8"
+        },
+        "capa": {
+          "cor": "#e46f82",
+          "borda": "#fbf5e8",
+          "fecho": "#f2c94c",
+          "estampa": "arminho"
+        },
+        "chapeu": {
+          "tipo": "coroa",
+          "cor": "#f2c94c",
+          "joia": "#e46f82",
+          "joiaForma": "coracao",
+          "joia2": "#f4a6b8",
+          "joia3": "#f4a6b8",
+          "manterLaco": true
+        },
+        "item": {
+          "tipo": "cetro",
+          "topo": "coracao",
+          "cor": "#e46f82"
+        }
+      },
+      "pirata": {
+        "colete": {
+          "cor": "#8e2a2e",
+          "estampa": "coracao",
+          "corEstampa": "#f4a6b8"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#f4a6b8",
+          "borda": "#e46f82",
+          "estampa": "flor",
+          "corEstampa": "#fbf5e8"
+        },
+        "meias": {
+          "cor": "#fbf5e8",
+          "listras": "#e46f82"
+        },
+        "cinto": {
+          "cor": "#e46f82"
+        },
+        "chapeu": {
+          "tipo": "tricornio",
+          "cor": "#8e2a2e",
+          "borda": "#f4a6b8",
+          "emblemaForma": "coracao",
+          "emblema": "#f4a6b8",
+          "laco": "#f4a6b8"
+        },
+        "botas": {
+          "cor": "#5a2a36"
+        }
+      },
+      "pijama": {
+        "_estilo": "camisola rosa de corações com babado (na altura do joelho), máscara de dormir, pantufa de coelhinho e ursinho",
+        "camisa": {
+          "cor": "#f8c8d4",
+          "manga": "bufante",
+          "listras": null
+        },
+        "calca": null,
+        "tunica": {
+          "cor": "#f8c8d4",
+          "comprimento": "media",
+          "estampa": "coracao",
+          "corEstampa": "#e46f82",
+          "babado": "#fbf5e8"
+        },
+        "botas": {
+          "cor": "#fbf5e8",
+          "cano": "pantufa",
+          "orelhas": "coelho",
+          "olhinhos": true
+        },
+        "chapeu": {
+          "tipo": "mascara_dormir",
+          "cor": "#e46f82",
+          "cor2": "#fbf5e8",
+          "desenho": "coracao"
+        },
+        "item": {
+          "tipo": "ursinho",
+          "cor": "#c98a4a",
+          "laco": "#e46f82"
+        }
+      },
+      "festa_junina": {
+        "_estilo": "vestido de chita com babado, flor no chapéu e bandeirinha",
+        "tunica": {
+          "cor": "#f8c8d4",
+          "comprimento": "longa",
+          "estampa": "chita",
+          "babado": "#e46f82"
+        },
+        "calca": null,
+        "camisa": {
+          "cor": "#fbf5e8",
+          "manga": "bufante",
+          "estampa": null
+        },
+        "chapeu": {
+          "faixa": "#e46f82",
+          "flor": "#e46f82",
+          "remendo": null
+        },
+        "botas": {
+          "cor": "#e46f82"
+        },
+        "item": {
+          "tipo": "bandeirinha",
+          "cor": "#e46f82"
+        }
+      },
+      "praia": {
+        "_estilo": "saída de praia rosa com flor no chapéu e laço",
+        "camisa": {
+          "cor": "#f8c8d4",
+          "manga": "bufante"
+        },
+        "shorts": null,
+        "saia": {
+          "cor": "#e46f82",
+          "estampa": "bolinhas",
+          "corEstampa": "#fbf5e8"
+        },
+        "chapeu": {
+          "faixa": "#e46f82",
+          "flor": "#e46f82",
+          "laco": "#e46f82"
+        },
+        "oculos_sol": null,
+        "botas": {
+          "cor": "#e46f82"
+        }
+      },
+      "inverno": {
+        "_estilo": "casaco rosa com gorro de pompom e cachecol de coração",
+        "camisa": {
+          "cor": "#f2a0b8",
+          "botoes": "#fbf5e8"
+        },
+        "saia": {
+          "cor": "#e46f82",
+          "babado": "#fbf5e8"
+        },
+        "calca": null,
+        "meias": {
+          "cor": "#fbf5e8"
+        },
+        "cachecol": {
+          "cor": "#fbf5e8",
+          "listra": "#e46f82"
+        },
+        "chapeu": {
+          "cor": "#fbf5e8",
+          "barra": "#f2a0b8",
+          "pompom": "#e46f82",
+          "emblemaForma": "coracao",
+          "emblema": "#e46f82"
+        },
+        "botas": {
+          "cor": "#fbf5e8"
+        },
+        "item": {
+          "tipo": "caneca",
+          "cor": "#e46f82"
+        }
+      },
+      "gala": {
+        "_estilo": "vestido longo rosa de babado e tiara de flores",
+        "camisa": {
+          "cor": "#f2a0b8",
+          "gola": "redonda",
+          "manga": "bufante"
+        },
+        "gravata": null,
+        "calca": null,
+        "tunica": {
+          "cor": "#e46f82",
+          "comprimento": "longa",
+          "babado": "#f8c8d4",
+          "estampa": "coracao",
+          "corEstampa": "#f8c8d4"
+        },
+        "chapeu": {
+          "tipo": "tiara_flores",
+          "cor": "#e46f82"
+        },
+        "botas": {
+          "cor": "#e46f82"
+        },
+        "colar": {
+          "cor": "#e8b62e",
+          "pingente": "#e46f82"
+        }
+      },
+      "chef": {
+        "_estilo": "confeiteira: avental de babado com coração",
+        "avental": {
+          "cor": "#f8c8d4",
+          "emblemaForma": "coracao",
+          "emblema": "#e46f82"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#e46f82",
+          "estampa": "bolinhas",
+          "corEstampa": "#fbf5e8"
+        },
+        "chapeu": {
+          "tipo": "faixa_cabelo",
+          "cor": "#e46f82",
+          "emblemaForma": "coracao"
+        },
+        "item": {
+          "tipo": "colher"
+        }
+      }
+    }
+  },
+  "morgana": {
+    "nome": "Morgana",
+    "apelido": "A Gamer",
+    "pele": "#f7dcc8",
+    "bochecha": "#f09aa4",
+    "olhos": "#1e1426",
+    "cabelo": {
+      "estilo": "liso_longo",
+      "cor": "#241a30",
+      "sombra": "#160f1f"
+    },
+    "acessorios": {
+      "fone": {
+        "cor": "#9a7bd0",
+        "sombra": "#6d4fa6",
+        "sempre": true
+      }
+    },
+    "assinatura": "#5b3a8c",
+    "assinatura2": "#f2c94c",
+    "altura": 0.98,
+    "pose_padrao": "parado",
+    "item_marca": "controle",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#f3e6cc",
+        "manga": "bufante"
+      },
+      "colete": {
+        "cor": "#5b3a8c"
+      },
+      "saia": {
+        "cor": "#3d2a5c",
+        "borda": "#2e1f47"
+      },
+      "meias": {
+        "cor": "#6a4a9c"
+      },
+      "botas": {
+        "cor": "#2e2238",
+        "cano": "alto"
+      },
+      "chapeu": {
+        "tipo": "bruxa",
+        "cor": "#5b3a8c",
+        "faixa": "#3d2a5c",
+        "emblema": "#f2c94c"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "sombria com toque fofo: preto e roxo, lua e caveirinha fofa, meias listradas, orelhinhas de gato",
+      "guerreiro": {
+        "armadura": {
+          "cor": "#4a4060",
+          "sombra": "#332b45",
+          "detalhe": "#f2c94c",
+          "emblema": "lua",
+          "borda": "#9a7bd0"
+        },
+        "ombreiras": {
+          "cor": "#4a4060",
+          "sombra": "#332b45",
+          "cravos": "#c9c3d6"
+        },
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "longa"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#2e2238",
+          "borda": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2e2238",
+          "listras": "#9a7bd0"
+        },
+        "botas": {
+          "cor": "#1e1626"
+        },
+        "luvas": {
+          "cor": "#2e2238"
+        },
+        "chapeu": {
+          "tipo": "capacete",
+          "cor": "#4a4060",
+          "sombra": "#332b45",
+          "pluma": "#9a7bd0",
+          "emblemaForma": "caveira",
+          "emblema": "#fbf5e8"
+        },
+        "item2": {
+          "tipo": "escudo",
+          "cor": "#2e2238",
+          "emblemaForma": "lua",
+          "emblema": "#f2c94c",
+          "borda": "#9a7bd0"
+        }
+      },
+      "mago": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#3d2a5c",
+          "comprimento": "curta",
+          "borda": "#9a7bd0",
+          "estampa": "estrela",
+          "corEstampa": "#f2c94c"
+        },
+        "meias": {
+          "cor": "#2e2238",
+          "listras": "#9a7bd0"
+        },
+        "capa": {
+          "cor": "#241a30",
+          "borda": "#9a7bd0",
+          "fecho": "#f2c94c",
+          "estampa": "lua"
+        },
+        "chapeu": {
+          "tipo": "bruxa",
+          "cor": "#2e2238",
+          "faixa": "#5b3a8c",
+          "emblema": "#f2c94c",
+          "estrelas": "#f2c94c"
+        },
+        "botas": {
+          "cor": "#1e1626",
+          "cano": "alto"
+        },
+        "item": {
+          "tipo": "cajado",
+          "topo": "lua",
+          "cor": "#f2c94c"
+        }
+      },
+      "ladino": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "longa"
+        },
+        "colete": {
+          "cor": "#3d2a5c",
+          "estampa": "caveira",
+          "corEstampa": "#fbf5e8"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#241a30",
+          "borda": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2e2238",
+          "listras": "#9a7bd0"
+        },
+        "capa": {
+          "cor": "#241a30",
+          "borda": "#5b3a8c",
+          "fecho": "#c9c3d6"
+        },
+        "capuz": {
+          "cor": "#241a30",
+          "sombra": "#160f1f",
+          "orelhas": "gato",
+          "dentro": "#9a7bd0"
+        },
+        "botas": {
+          "cor": "#1e1626"
+        },
+        "luvas": {
+          "cor": "#2e2238"
+        }
+      },
+      "arqueiro": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#3a3550",
+          "comprimento": "curta",
+          "borda": "#9a7bd0",
+          "estampa": "estrela",
+          "corEstampa": "#c9c3d6"
+        },
+        "calca": null,
+        "meias": {
+          "cor": "#2e2238",
+          "listras": "#9a7bd0"
+        },
+        "capuz": {
+          "cor": "#3a3550",
+          "sombra": "#26223a",
+          "orelhas": "gato",
+          "dentro": "#9a7bd0"
+        },
+        "botas": {
+          "cor": "#1e1626"
+        },
+        "luvas": {
+          "cor": "#2e2238"
+        },
+        "item": {
+          "tipo": "arco",
+          "cor": "#2e2238",
+          "enfeite": "lua",
+          "corEnfeite": "#f2c94c"
+        }
+      },
+      "bardo": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "bufante"
+        },
+        "colete": {
+          "cor": "#5b3a8c",
+          "borda": "#9a7bd0",
+          "estampa": "estrela",
+          "corEstampa": "#f2c94c"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#241a30",
+          "borda": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2e2238",
+          "listras": "#9a7bd0"
+        },
+        "chapeu": {
+          "tipo": "boina",
+          "cor": "#241a30",
+          "pena": "#9a7bd0",
+          "emblemaForma": "caveira",
+          "emblema": "#fbf5e8"
+        },
+        "botas": {
+          "cor": "#1e1626"
+        },
+        "item": {
+          "tipo": "alaude",
+          "cor": "#3d2a5c",
+          "enfeite": "lua",
+          "corEnfeite": "#f2c94c"
+        }
+      },
+      "clerigo": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#2e2238",
+          "comprimento": "longa",
+          "borda": "#c9c3d6",
+          "estampa": "lua",
+          "corEstampa": "#f2c94c"
+        },
+        "capa": {
+          "cor": "#5b3a8c",
+          "borda": "#c9c3d6",
+          "fecho": "#f2c94c",
+          "estampa": "lua"
+        },
+        "cinto": {
+          "cor": "#5b3a8c",
+          "fivela": "#c9c3d6"
+        },
+        "colar": {
+          "cor": "#c9c3d6"
+        },
+        "item": {
+          "tipo": "cetro",
+          "topo": "lua",
+          "cor": "#f2c94c"
+        }
+      },
+      "realeza": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "bufante"
+        },
+        "tunica": {
+          "cor": "#241a30",
+          "comprimento": "longa",
+          "borda": "#9a7bd0",
+          "estampa": "estrela",
+          "corEstampa": "#c9c3d6"
+        },
+        "capa": {
+          "cor": "#5b3a8c",
+          "borda": "#c9c3d6",
+          "fecho": "#c9c3d6",
+          "estampa": "lua"
+        },
+        "cinto": {
+          "cor": "#c9c3d6",
+          "fivela": "#5b3a8c"
+        },
+        "chapeu": {
+          "tipo": "coroa",
+          "cor": "#c9c3d6",
+          "joia": "#9a7bd0",
+          "joiaForma": "lua",
+          "joia2": "#5b3a8c",
+          "joia3": "#5b3a8c"
+        },
+        "item": {
+          "tipo": "cetro",
+          "topo": "caveira",
+          "cor": "#fbf5e8"
+        }
+      },
+      "pirata": {
+        "camisa": {
+          "cor": "#2e2238",
+          "manga": "bufante"
+        },
+        "colete": {
+          "cor": "#5b3a8c",
+          "estampa": "caveira",
+          "corEstampa": "#fbf5e8"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#241a30",
+          "borda": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2e2238",
+          "listras": "#9a7bd0"
+        },
+        "cinto": {
+          "cor": "#9a7bd0"
+        },
+        "chapeu": {
+          "tipo": "tricornio",
+          "cor": "#241a30",
+          "borda": "#9a7bd0",
+          "emblemaForma": "caveira",
+          "emblema": "#fbf5e8"
+        },
+        "botas": {
+          "cor": "#1e1626"
+        }
+      },
+      "pijama": {
+        "_estilo": "moletom preto com capuz de gatinho, calça listrada roxa, pantufa de gato e o controle",
+        "camisa": {
+          "cor": "#2b2238",
+          "manga": "longa",
+          "listras": null,
+          "estampa": null
+        },
+        "calca": {
+          "cor": "#5b3a8c",
+          "listras": "#2b2238"
+        },
+        "botas": {
+          "cor": "#2b2238",
+          "cano": "pantufa",
+          "orelhas": "gato",
+          "olhinhos": true
+        },
+        "chapeu": null,
+        "capuz": {
+          "cor": "#2b2238",
+          "orelhas": "gato"
+        },
+        "item": {
+          "tipo": "controle"
+        }
+      },
+      "festa_junina": {
+        "_estilo": "caipira gótica: xadrez roxo e preto, saia escura, meia listrada",
+        "camisa": {
+          "cor": "#5b3a8c",
+          "corEstampa": "#2b2238"
+        },
+        "calca": null,
+        "saia": {
+          "cor": "#2b2238",
+          "babado": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2b2238",
+          "listras": "#5b3a8c"
+        },
+        "chapeu": {
+          "cor": "#c9a85a",
+          "faixa": "#2b2238",
+          "remendo": "#5b3a8c"
+        },
+        "item": {
+          "tipo": "bandeirinha",
+          "cor": "#5b3a8c"
+        }
+      },
+      "praia": {
+        "_estilo": "gótica na praia: tudo preto, chapéu preto enorme e protetor fator 100",
+        "camisa": {
+          "cor": "#2b2238",
+          "manga": "longa"
+        },
+        "shorts": null,
+        "saia": {
+          "cor": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2b2238",
+          "listras": "#5b3a8c"
+        },
+        "chapeu": {
+          "cor": "#2b2238",
+          "faixa": "#5b3a8c",
+          "laco": "#5b3a8c"
+        },
+        "botas": {
+          "cor": "#2b2238"
+        },
+        "item": {
+          "tipo": "garrafa",
+          "cor": "#f2f2f2"
+        }
+      },
+      "inverno": {
+        "_estilo": "gorro de gatinho preto e cachecol listrado roxo",
+        "camisa": {
+          "cor": "#2b2238",
+          "botoes": "#5b3a8c"
+        },
+        "calca": {
+          "cor": "#3d2a5c"
+        },
+        "cachecol": {
+          "cor": "#5b3a8c",
+          "listra": "#2b2238"
+        },
+        "chapeu": {
+          "cor": "#2b2238",
+          "barra": "#5b3a8c",
+          "orelhas": "gato",
+          "pompom": null,
+          "emblemaForma": "lua",
+          "emblema": "#c9b3f0"
+        },
+        "item": {
+          "tipo": "controle"
+        }
+      },
+      "gala": {
+        "_estilo": "vestido preto com babado roxo e cartolinha torta de lua",
+        "camisa": {
+          "cor": "#2b2238",
+          "gola": "redonda"
+        },
+        "gravata": null,
+        "calca": null,
+        "saia": {
+          "cor": "#2b2238",
+          "babado": "#5b3a8c"
+        },
+        "meias": {
+          "cor": "#2b2238",
+          "listras": "#5b3a8c"
+        },
+        "chapeu": {
+          "cor": "#2b2238",
+          "faixa": "#5b3a8c",
+          "emblemaForma": "lua",
+          "emblema": "#c9b3f0",
+          "torto": -10
+        },
+        "item": {
+          "tipo": "taca",
+          "cor": "#8a3b8c"
+        }
+      },
+      "chef": {
+        "_estilo": "cozinha de poção: avental preto de caveirinha e caldeirão... digo, colher",
+        "camisa": {
+          "cor": "#2b2238",
+          "botoes": "#5b3a8c"
+        },
+        "avental": {
+          "cor": "#5b3a8c",
+          "emblemaForma": "caveira",
+          "emblema": "#fbf5e8"
+        },
+        "calca": {
+          "cor": "#2b2238",
+          "estampa": null
+        },
+        "chapeu": {
+          "tipo": "bruxa",
+          "cor": "#2b2238"
+        },
+        "item": {
+          "tipo": "colher"
+        }
+      }
+    }
+  },
+  "kenji": {
+    "nome": "Kenji",
+    "apelido": "O Caótico",
+    "pele": "#f2c8a2",
+    "bochecha": "#ee8c84",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "espetado",
+      "cor": "#4a2c1c",
+      "sombra": "#331d11"
+    },
+    "acessorios": {
+      "bandana": {
+        "cor": "#b8302c",
+        "sombra": "#8c201e"
+      }
+    },
+    "assinatura": "#a8302c",
+    "assinatura2": "#5a3a22",
+    "altura": 1.0,
+    "pose_padrao": "maos_na_cintura",
+    "item_marca": "espada",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#f3e6cc",
+        "manga": "curta"
+      },
+      "colete": {
+        "cor": "#9b2d2a"
+      },
+      "cinto": {
+        "cor": "#4a2e1e",
+        "fivela": "#e8b62e"
+      },
+      "shorts": {
+        "cor": "#3b3330"
+      },
+      "luvas": {
+        "cor": "#6b3f22"
+      },
+      "botas": {
+        "cor": "#5a3a22",
+        "cano": "alto"
+      },
+      "bolsa": {
+        "cor": "#6b3f22",
+        "lado": "dir",
+        "tipo": "pochete"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "caótico e engraçado: panela na cabeça, frigideira, remendos, botas de cores diferentes, bandana sempre",
+      "guerreiro": {
+        "armadura": {
+          "cor": "#b9c0c9",
+          "sombra": "#8a93a0",
+          "detalhe": "#a8302c",
+          "emblema": "raio",
+          "estampa": "remendo",
+          "corEstampa": "#c8955a"
+        },
+        "ombreiras": {
+          "cor": "#c8955a",
+          "sombra": "#8a5530"
+        },
+        "calca": {
+          "cor": "#e8823a",
+          "estampa": "remendo"
+        },
+        "botas": {
+          "cor": "#5a3a22",
+          "corDir": "#3a6a8a"
+        },
+        "chapeu": {
+          "tipo": "panela",
+          "cor": "#aab4c0",
+          "sombra": "#6b7480",
+          "manterBandana": true
+        },
+        "item": {
+          "tipo": "espada",
+          "madeira": true
+        },
+        "item2": {
+          "tipo": "escudo",
+          "forma": "tampa"
+        }
+      },
+      "mago": {
+        "camisa": {
+          "cor": "#e8823a",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#a8302c",
+          "comprimento": "longa",
+          "borda": "#e8823a",
+          "estampa": "remendo",
+          "corEstampa": "#c8955a"
+        },
+        "chapeu": {
+          "tipo": "bruxa",
+          "cor": "#e8823a",
+          "faixa": "#a8302c",
+          "emblema": "#f6c23a",
+          "emblemaForma": "raio",
+          "remendo": "#c8955a",
+          "torto": -14
+        },
+        "botas": {
+          "cor": "#5a3a22",
+          "corDir": "#7fae5a",
+          "cano": "baixo"
+        },
+        "item": {
+          "tipo": "frigideira",
+          "ovo": true
+        }
+      },
+      "ladino": {
+        "camisa": {
+          "cor": "#e8823a",
+          "manga": "curta"
+        },
+        "colete": {
+          "cor": "#6b4a2e",
+          "estampa": "remendo",
+          "corEstampa": "#c8955a"
+        },
+        "calca": {
+          "cor": "#3b3330",
+          "estampa": "remendo",
+          "corEstampa": "#a8302c"
+        },
+        "capa": {
+          "cor": "#a8302c",
+          "borda": "#8c201e",
+          "fecho": "#e8b62e"
+        },
+        "capuz": null,
+        "chapeu": {
+          "tipo": "panela",
+          "cor": "#aab4c0",
+          "sombra": "#6b7480",
+          "manterBandana": true,
+          "torto": 10
+        },
+        "botas": {
+          "cor": "#3a2618",
+          "corDir": "#a8302c"
+        },
+        "item": {
+          "tipo": "frigideira"
+        }
+      },
+      "arqueiro": {
+        "tunica": {
+          "cor": "#e8823a",
+          "comprimento": "curta",
+          "borda": "#a8302c",
+          "estampa": "remendo",
+          "corEstampa": "#7fae5a"
+        },
+        "capuz": null,
+        "calca": {
+          "cor": "#3b3330"
+        },
+        "botas": {
+          "cor": "#5a3a22",
+          "corDir": "#3a6a8a"
+        },
+        "item": {
+          "tipo": "arco",
+          "cor": "#a8302c",
+          "enfeite": "raio",
+          "corEnfeite": "#f6c23a"
+        }
+      },
+      "bardo": {
+        "colete": {
+          "cor": "#a8302c",
+          "estampa": "remendo",
+          "corEstampa": "#e8823a"
+        },
+        "calca": {
+          "cor": "#e8823a",
+          "estampa": "remendo",
+          "corEstampa": "#7fae5a"
+        },
+        "chapeu": {
+          "tipo": "boina",
+          "cor": "#e8823a",
+          "pena": "#7fae5a",
+          "remendo": "#c8955a",
+          "torto": -12,
+          "manterBandana": true
+        },
+        "botas": {
+          "cor": "#5a3a22",
+          "corDir": "#7fae5a"
+        },
+        "item": {
+          "tipo": "alaude",
+          "cor": "#e8823a",
+          "enfeite": "raio",
+          "corEnfeite": "#f6c23a"
+        }
+      },
+      "clerigo": {
+        "tunica": {
+          "cor": "#fbf5e8",
+          "comprimento": "longa",
+          "borda": "#e8823a",
+          "estampa": "remendo",
+          "corEstampa": "#c8955a"
+        },
+        "capa": {
+          "cor": "#a8302c",
+          "borda": "#e8823a"
+        },
+        "colar": {
+          "cor": "#aab4c0"
+        },
+        "botas": {
+          "cor": "#5a3a22",
+          "corDir": "#a8302c",
+          "cano": "baixo"
+        },
+        "item": {
+          "tipo": "frigideira",
+          "ovo": true
+        }
+      },
+      "realeza": {
+        "tunica": {
+          "cor": "#a8302c",
+          "comprimento": "longa",
+          "borda": "#e8b62e",
+          "estampa": "remendo",
+          "corEstampa": "#c8955a"
+        },
+        "capa": {
+          "cor": "#e8823a",
+          "borda": "#fbf5e8",
+          "fecho": "#e8b62e",
+          "estampa": "arminho"
+        },
+        "chapeu": {
+          "tipo": "coroa",
+          "cor": "#f2c94c",
+          "torto": -18,
+          "manterBandana": true
+        },
+        "botas": {
+          "cor": "#5a3420",
+          "corDir": "#3a6a8a",
+          "cano": "baixo"
+        },
+        "item": {
+          "tipo": "frigideira"
+        }
+      },
+      "pirata": {
+        "colete": {
+          "cor": "#2f2c2a",
+          "estampa": "remendo",
+          "corEstampa": "#c8955a"
+        },
+        "calca": {
+          "cor": "#3a4a6a",
+          "estampa": "remendo",
+          "corEstampa": "#e8823a"
+        },
+        "cinto": {
+          "cor": "#e8823a"
+        },
+        "chapeu": {
+          "tipo": "tricornio",
+          "cor": "#2a1c14",
+          "torto": 15,
+          "emblemaForma": "raio",
+          "emblema": "#f6c23a",
+          "manterBandana": true
+        },
+        "botas": {
+          "cor": "#2a1c14",
+          "corDir": "#a8302c"
+        },
+        "item": {
+          "tipo": "espada",
+          "madeira": true
+        }
+      },
+      "pijama": {
+        "_estilo": "macacão de dinossauro, uma pantufa de cada cor e pizza fria",
+        "camisa": {
+          "cor": "#7fbf5a",
+          "manga": "longa",
+          "listras": null
+        },
+        "calca": {
+          "cor": "#7fbf5a",
+          "listras": null
+        },
+        "chapeu": null,
+        "capuz": {
+          "cor": "#7fbf5a",
+          "orelhas": "dino",
+          "espinhos": "#f2c94c"
+        },
+        "botas": {
+          "cor": "#f2c94c",
+          "corDir": "#e46f82",
+          "cano": "pantufa"
+        },
+        "item": {
+          "tipo": "pizza"
+        }
+      },
+      "festa_junina": {
+        "_estilo": "o caipira mais exagerado do arraial: remendos em tudo e chapéu torto",
+        "calca": {
+          "estampa": "remendo"
+        },
+        "chapeu": {
+          "torto": -14,
+          "remendo": "#3a9ad9"
+        },
+        "botas": {
+          "corDir": "#3a9ad9"
+        },
+        "item": {
+          "tipo": "milho"
+        }
+      },
+      "praia": {
+        "_estilo": "turista caótico: camisa florida, boia... e frigideira (pra fazer omelete na areia)",
+        "camisa": {
+          "cor": "#f6c23a",
+          "manga": "curta",
+          "gola": "amarrada",
+          "estampa": "chita",
+          "cores": [
+            "#e8495f",
+            "#3a9ad9",
+            "#7fae5a"
+          ]
+        },
+        "shorts": {
+          "cor": "#3a9ad9"
+        },
+        "chapeu": null,
+        "botas": {
+          "cor": "#e46f82",
+          "corDir": "#3a9ad9"
+        },
+        "item": {
+          "tipo": "frigideira",
+          "ovo": true
+        }
+      },
+      "inverno": {
+        "_estilo": "de casaco por cima do avental, gorro torto e cachecol arrastando",
+        "chapeu": {
+          "cor": "#f2c94c",
+          "barra": "#e46f82",
+          "listra": "#3a9ad9",
+          "pompom": "#e46f82",
+          "torto": 12
+        },
+        "cachecol": {
+          "cor": "#f2c94c",
+          "listra": "#3a9ad9"
+        },
+        "botas": {
+          "corDir": "#3a9ad9"
+        },
+        "item": {
+          "tipo": "frigideira"
+        }
+      },
+      "gala": {
+        "_estilo": "paletó emprestado, gravata errada e uma coxinha... digo, pizza na mão",
+        "camisa": {
+          "cor": "#7a4a2a",
+          "interna": "#f6c23a"
+        },
+        "gravata": {
+          "cor": "#3a9ad9"
+        },
+        "calca": {
+          "cor": "#3a3f55"
+        },
+        "chapeu": {
+          "torto": 16,
+          "faixa": "#e46f82"
+        },
+        "botas": {
+          "cor": "#fbf5e8",
+          "cano": "tenis",
+          "corDir": "#e46f82"
+        },
+        "item": {
+          "tipo": "pizza"
+        }
+      },
+      "chef": {
+        "_estilo": "o chef do caos: chapéu torto, avental manchado e frigideira com ovo voando",
+        "avental": {
+          "cor": "#fbf5e8",
+          "bolso": "#e46f82",
+          "emblemaForma": "remendo",
+          "emblema": "#f2c94c"
+        },
+        "chapeu": {
+          "torto": -12
+        },
+        "botas": {
+          "corDir": "#e46f82"
+        },
+        "item": {
+          "tipo": "frigideira",
+          "ovo": true
+        }
+      }
+    },
+    "corpo": {
+      "largura": 1.2,
+      "barriga": true,
+      "rosto": 1.05
+    }
+  },
+  "augusto": {
+    "nome": "Augusto",
+    "apelido": "O Concursado",
+    "pele": "#f8dcc0",
+    "bochecha": "#f2a09a",
+    "olhos": "#24160f",
+    "cabelo": {
+      "estilo": "liso_curto",
+      "cor": "#f1cf72",
+      "sombra": "#d8ad4c"
+    },
+    "acessorios": {
+      "oculos": {
+        "cor": "#1d1714",
+        "sempre": true
+      }
+    },
+    "assinatura": "#4f6b34",
+    "assinatura2": "#a8322d",
+    "altura": 1.04,
+    "pose_padrao": "bracos_cruzados",
+    "item_marca": "livro",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#faf3e6",
+        "manga": "longa_dobrada"
+      },
+      "colete": {
+        "cor": "#4f6b34"
+      },
+      "gravata": {
+        "cor": "#a8322d"
+      },
+      "cinto": {
+        "cor": "#3a2618",
+        "fivela": "#e8b62e"
+      },
+      "calca": {
+        "cor": "#3a2e2a"
+      },
+      "botas": {
+        "cor": "#4a2e1e",
+        "cano": "baixo"
+      },
+      "bolsa": {
+        "cor": "#7a4a2a",
+        "lado": "esq"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "sóbrio: verde-musgo, cinza e bege, sem dourado, sem pluma, gravata sempre, grimório no lugar de enfeites",
+      "guerreiro": {
+        "armadura": {
+          "cor": "#9aa09a",
+          "sombra": "#7a807a",
+          "detalhe": "#4f6b34",
+          "emblema": "livro"
+        },
+        "ombreiras": {
+          "cor": "#9aa09a",
+          "sombra": "#7a807a"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "calca": {
+          "cor": "#3a2e2a"
+        },
+        "chapeu": {
+          "tipo": "capacete",
+          "cor": "#9aa09a",
+          "sombra": "#7a807a",
+          "pluma": null
+        },
+        "item2": {
+          "tipo": "escudo",
+          "cor": "#4f6b34",
+          "emblemaForma": "livro",
+          "emblema": "#d9cbb0",
+          "borda": "#3a4a28"
+        },
+        "luvas": {
+          "cor": "#5a3a22"
+        }
+      },
+      "mago": {
+        "camisa": {
+          "cor": "#faf3e6",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#4f6b34",
+          "comprimento": "longa",
+          "borda": "#3a4a28"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "cinto": {
+          "cor": "#3a2618",
+          "fivela": "#9aa09a"
+        },
+        "chapeu": {
+          "tipo": "bruxa",
+          "cor": "#3a4a28",
+          "faixa": "#2a3520",
+          "emblema": "#d9cbb0",
+          "emblemaForma": "livro"
+        },
+        "item": {
+          "tipo": "grimorio",
+          "cor": "#3a4a3a",
+          "emblemaForma": "livro"
+        }
+      },
+      "ladino": {
+        "camisa": {
+          "cor": "#faf3e6",
+          "manga": "longa"
+        },
+        "colete": {
+          "cor": "#5a5f58"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "calca": {
+          "cor": "#3a3a38"
+        },
+        "capa": {
+          "cor": "#4a4f48",
+          "borda": "#3a3f38",
+          "fecho": "#9aa09a"
+        },
+        "capuz": {
+          "cor": "#4a4f48",
+          "sombra": "#3a3f38"
+        }
+      },
+      "arqueiro": {
+        "camisa": {
+          "cor": "#faf3e6",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#5a6b44",
+          "comprimento": "curta",
+          "borda": "#3a4a28"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "capuz": {
+          "cor": "#5a6b44",
+          "sombra": "#3a4a28"
+        },
+        "item": {
+          "tipo": "arco",
+          "cor": "#5a3a22"
+        }
+      },
+      "bardo": {
+        "camisa": {
+          "cor": "#faf3e6",
+          "manga": "longa"
+        },
+        "colete": {
+          "cor": "#4f6b34"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "calca": {
+          "cor": "#3a2e2a"
+        },
+        "chapeu": {
+          "tipo": "boina",
+          "cor": "#4f6b34",
+          "pena": null
+        },
+        "item": {
+          "tipo": "alaude",
+          "cor": "#8a6a48"
+        }
+      },
+      "clerigo": {
+        "tunica": {
+          "cor": "#d9cbb0",
+          "comprimento": "longa",
+          "borda": "#8a7a5a"
+        },
+        "capa": {
+          "cor": "#4f6b34",
+          "borda": "#3a4a28",
+          "fecho": "#9aa09a"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "cinto": {
+          "cor": "#5a3a22",
+          "fivela": "#9aa09a"
+        },
+        "colar": null,
+        "item": {
+          "tipo": "grimorio",
+          "cor": "#5a3a22",
+          "emblemaForma": "livro"
+        }
+      },
+      "realeza": {
+        "camisa": {
+          "cor": "#faf3e6",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#3a4a28",
+          "comprimento": "longa",
+          "borda": "#8a7a5a"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "capa": {
+          "cor": "#5a5f58",
+          "borda": "#3a3f38",
+          "fecho": "#c8b88a"
+        },
+        "chapeu": {
+          "tipo": "coroa",
+          "cor": "#c8b88a",
+          "joia": "#4f6b34",
+          "simples": true
+        },
+        "item": {
+          "tipo": "grimorio",
+          "cor": "#3a4a28",
+          "emblemaForma": "livro"
+        }
+      },
+      "pirata": {
+        "camisa": {
+          "cor": "#faf3e6",
+          "manga": "longa"
+        },
+        "colete": {
+          "cor": "#4a4f48"
+        },
+        "gravata": {
+          "cor": "#a8322d"
+        },
+        "calca": {
+          "cor": "#3a3a38"
+        },
+        "cinto": {
+          "cor": "#3a2618",
+          "fivela": "#9aa09a"
+        },
+        "chapeu": {
+          "tipo": "tricornio",
+          "cor": "#4a4f48",
+          "emblemaForma": "livro",
+          "emblema": "#d9cbb0"
+        },
+        "item": {
+          "tipo": "espada",
+          "curva": true
+        }
+      },
+      "pijama": {
+        "_estilo": "pijama clássico azul-marinho de botão, touca combinando e livro de estudo",
+        "camisa": {
+          "cor": "#3a4f7a",
+          "listras": "#5c75a8",
+          "botoes": "#fbf5e8",
+          "gola": "amarrada"
+        },
+        "calca": {
+          "cor": "#3a4f7a",
+          "listras": "#5c75a8"
+        },
+        "botas": {
+          "cor": "#6a4630",
+          "cano": "pantufa"
+        },
+        "chapeu": {
+          "tipo": "touca",
+          "cor": "#3a4f7a",
+          "pompom": "#fbf5e8"
+        },
+        "item": {
+          "tipo": "livro",
+          "cor": "#7a3b2e"
+        }
+      },
+      "festa_junina": {
+        "_estilo": "o tímido do arraial: xadrez marrom discreto, sem remendo",
+        "camisa": {
+          "cor": "#8a6a4a",
+          "corEstampa": "#5a4430"
+        },
+        "calca": {
+          "cor": "#4a4f60",
+          "estampa": null
+        },
+        "chapeu": {
+          "faixa": "#5a4430",
+          "remendo": null
+        },
+        "item": {
+          "tipo": "caneca",
+          "cor": "#c8955a"
+        }
+      },
+      "praia": {
+        "_estilo": "de camisa social na praia, estudando à sombra",
+        "camisa": {
+          "cor": "#dfe6ee",
+          "manga": "curta",
+          "gola": "amarrada"
+        },
+        "shorts": {
+          "cor": "#5a6070"
+        },
+        "oculos_sol": null,
+        "chapeu": {
+          "cor": "#d9cfb8",
+          "faixa": "#5a6070"
+        },
+        "botas": {
+          "cor": "#5a6070"
+        },
+        "item": {
+          "tipo": "livro",
+          "cor": "#3a4f7a"
+        }
+      },
+      "inverno": {
+        "_estilo": "sobretudo cinza sóbrio, cachecol liso, sem pompom",
+        "camisa": {
+          "cor": "#5a6070",
+          "botoes": "#2f3340"
+        },
+        "calca": {
+          "cor": "#3a3f55"
+        },
+        "cachecol": {
+          "cor": "#7a3b2e",
+          "listra": null
+        },
+        "chapeu": {
+          "tipo": "boina",
+          "cor": "#3a3f55"
+        },
+        "item": {
+          "tipo": "livro",
+          "cor": "#7a3b2e"
+        }
+      },
+      "gala": {
+        "_estilo": "terno cinza impecável, gravata comum, sem cartola",
+        "camisa": {
+          "cor": "#4a4f60"
+        },
+        "gravata": {
+          "cor": "#7a3b2e",
+          "tipo": null
+        },
+        "calca": {
+          "cor": "#4a4f60"
+        },
+        "chapeu": null
+      },
+      "chef": {
+        "_estilo": "segue a receita à risca: avental marrom liso e livro de receitas",
+        "avental": {
+          "cor": "#7a5a3a"
+        },
+        "chapeu": null,
+        "calca": {
+          "estampa": null
+        },
+        "item": {
+          "tipo": "livro",
+          "cor": "#7fae5a"
+        }
+      }
+    }
+  },
+  "damiao": {
+    "nome": "Damião",
+    "apelido": "O Solo Leveling Baiano",
+    "pele": "#a8673e",
+    "bochecha": "#c9705a",
+    "olhos": "#1c120c",
+    "cabelo": {
+      "estilo": "afro",
+      "cor": "#2a1a12",
+      "sombra": "#1a0f09"
+    },
+    "acessorios": {
+      "brincos": {
+        "cor": "#f2b630",
+        "so_um": true
+      }
+    },
+    "assinatura": "#233d8c",
+    "assinatura2": "#e8b62e",
+    "altura": 1.0,
+    "pose_padrao": "parado",
+    "item_marca": "adaga",
+    "roupa_padrao": {
+      "camisa": {
+        "cor": "#f3e3c3",
+        "manga": "longa",
+        "gola": "amarrada"
+      },
+      "cinto": {
+        "cor": "#5a3a22",
+        "fivela": "#e8b62e"
+      },
+      "calca": {
+        "cor": "#3a2c26"
+      },
+      "capa": {
+        "cor": "#233d8c",
+        "borda": "#e8b62e",
+        "fecho": "#e8b62e",
+        "estampa": "arabesco"
+      },
+      "botas": {
+        "cor": "#5a3a22",
+        "cano": "alto"
+      }
+    },
+    "ajustes_de_roupa": {
+      "_estilo": "imponente: capa longa de gola alta azul e dourada, ombreiras douradas, armas grandes, aura azul",
+      "guerreiro": {
+        "armadura": {
+          "cor": "#2a3a6e",
+          "sombra": "#16275e",
+          "detalhe": "#e8b62e",
+          "emblema": "estrela",
+          "borda": "#e8b62e"
+        },
+        "ombreiras": {
+          "cor": "#e8b62e",
+          "sombra": "#b8862a",
+          "grande": true,
+          "borda": "#fbf5e8"
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "calca": {
+          "cor": "#16275e"
+        },
+        "luvas": {
+          "cor": "#16275e"
+        },
+        "botas": {
+          "cor": "#2a1c14"
+        },
+        "chapeu": null,
+        "item": {
+          "tipo": "espada",
+          "grande": true
+        },
+        "item2": null,
+        "aura": {
+          "cor": "#4fa3ff"
+        }
+      },
+      "mago": {
+        "camisa": {
+          "cor": "#16275e",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#233d8c",
+          "comprimento": "longa",
+          "borda": "#e8b62e",
+          "estampa": "estrela",
+          "corEstampa": "#e8b62e"
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "ombreiras": {
+          "cor": "#e8b62e",
+          "sombra": "#b8862a",
+          "borda": "#fbf5e8"
+        },
+        "chapeu": null,
+        "item": {
+          "tipo": "cajado",
+          "grande": true,
+          "cor": "#7fd3f7"
+        },
+        "aura": {
+          "cor": "#4fa3ff"
+        }
+      },
+      "ladino": {
+        "camisa": {
+          "cor": "#16275e",
+          "manga": "longa"
+        },
+        "colete": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e"
+        },
+        "calca": {
+          "cor": "#16275e"
+        },
+        "capa": {
+          "cor": "#16275e",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "capuz": null,
+        "luvas": {
+          "cor": "#16275e"
+        },
+        "item": {
+          "tipo": "adaga"
+        },
+        "item2": {
+          "tipo": "adaga"
+        },
+        "aura": {
+          "cor": "#7f6bff"
+        }
+      },
+      "arqueiro": {
+        "camisa": {
+          "cor": "#16275e",
+          "manga": "longa"
+        },
+        "tunica": {
+          "cor": "#233d8c",
+          "comprimento": "curta",
+          "borda": "#e8b62e"
+        },
+        "capuz": null,
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "ombreiras": {
+          "cor": "#e8b62e",
+          "sombra": "#b8862a"
+        },
+        "item": {
+          "tipo": "arco",
+          "cor": "#e8b62e",
+          "enfeite": "estrela",
+          "corEnfeite": "#fbf5e8"
+        },
+        "aura": {
+          "cor": "#4fa3ff"
+        }
+      },
+      "bardo": {
+        "colete": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "estampa": "estrela",
+          "corEstampa": "#e8b62e"
+        },
+        "calca": {
+          "cor": "#16275e"
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "chapeu": {
+          "tipo": "boina",
+          "cor": "#233d8c",
+          "pena": "#e8b62e"
+        },
+        "item": {
+          "tipo": "alaude",
+          "cor": "#e8b62e"
+        }
+      },
+      "clerigo": {
+        "tunica": {
+          "cor": "#fbf5e8",
+          "comprimento": "longa",
+          "borda": "#e8b62e",
+          "estampa": "estrela",
+          "corEstampa": "#e8b62e"
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "ombreiras": {
+          "cor": "#e8b62e",
+          "sombra": "#b8862a",
+          "borda": "#fbf5e8"
+        },
+        "colar": {
+          "cor": "#e8b62e"
+        },
+        "item": {
+          "tipo": "cetro",
+          "topo": "estrela",
+          "cor": "#f2c94c"
+        },
+        "aura": {
+          "cor": "#f6d76a"
+        }
+      },
+      "realeza": {
+        "tunica": {
+          "cor": "#233d8c",
+          "comprimento": "longa",
+          "borda": "#e8b62e",
+          "estampa": "estrela",
+          "corEstampa": "#e8b62e"
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#fbf5e8",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arminho"
+        },
+        "ombreiras": {
+          "cor": "#e8b62e",
+          "sombra": "#b8862a",
+          "grande": true
+        },
+        "chapeu": {
+          "tipo": "coroa",
+          "cor": "#e8b62e",
+          "joia": "#3a7bd5",
+          "joia2": "#3a7bd5",
+          "joia3": "#3a7bd5"
+        },
+        "item": {
+          "tipo": "espada",
+          "grande": true
+        },
+        "aura": {
+          "cor": "#4fa3ff"
+        }
+      },
+      "pirata": {
+        "colete": {
+          "cor": "#16275e",
+          "borda": "#e8b62e"
+        },
+        "calca": {
+          "cor": "#233d8c"
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "longa": true,
+          "estampa": "arabesco"
+        },
+        "chapeu": {
+          "tipo": "tricornio",
+          "cor": "#16275e",
+          "borda": "#e8b62e",
+          "emblemaForma": "estrela",
+          "emblema": "#e8b62e"
+        },
+        "item": {
+          "tipo": "espada",
+          "curva": true
+        },
+        "aura": {
+          "cor": "#4fa3ff"
+        }
+      },
+      "pijama": {
+        "_estilo": "robe de veludo azul com bordas douradas, pantufa dourada e caneca: imponente até dormindo",
+        "camisa": {
+          "cor": "#fbf5e8",
+          "listras": null
+        },
+        "calca": {
+          "cor": "#16275e",
+          "listras": null
+        },
+        "tunica": {
+          "cor": "#233d8c",
+          "comprimento": "longa",
+          "borda": "#e8b62e",
+          "estampa": "estrela",
+          "corEstampa": "#e8b62e"
+        },
+        "cinto": {
+          "cor": "#e8b62e",
+          "fivela": "#e8b62e"
+        },
+        "botas": {
+          "cor": "#e8b62e",
+          "cano": "pantufa"
+        },
+        "chapeu": null,
+        "item": {
+          "tipo": "caneca",
+          "cor": "#233d8c"
+        }
+      },
+      "festa_junina": {
+        "_estilo": "o noivo da quadrilha: xadrez azul, lenço dourado e capa por cima",
+        "camisa": {
+          "cor": "#233d8c",
+          "corEstampa": "#e8b62e"
+        },
+        "calca": {
+          "cor": "#3a2c26",
+          "estampa": null
+        },
+        "gravata": {
+          "cor": "#e8b62e",
+          "tipo": "borboleta"
+        },
+        "chapeu": {
+          "faixa": "#e8b62e",
+          "remendo": null
+        },
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e"
+        },
+        "item": {
+          "tipo": "bandeirinha",
+          "cor": "#e8b62e"
+        }
+      },
+      "praia": {
+        "_estilo": "o salva-vidas imponente: regata, capa (sim, na praia) e óculos escuros",
+        "camisa": {
+          "cor": "#d63a3a",
+          "manga": "regata"
+        },
+        "shorts": {
+          "cor": "#233d8c"
+        },
+        "chapeu": null,
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e"
+        },
+        "botas": {
+          "cor": "#233d8c"
+        }
+      },
+      "inverno": {
+        "_estilo": "capa de inverno com gola alta e borda de arminho",
+        "camisa": {
+          "cor": "#233d8c",
+          "botoes": "#e8b62e"
+        },
+        "chapeu": null,
+        "cachecol": null,
+        "capa": {
+          "cor": "#233d8c",
+          "borda": "#fbf5e8",
+          "fecho": "#e8b62e",
+          "forro": "#16275e",
+          "gola_alta": true,
+          "estampa": "arminho"
+        },
+        "item": null
+      },
+      "gala": {
+        "_estilo": "o anfitrião: paletó azul com botão dourado e capa de gala",
+        "camisa": {
+          "cor": "#233d8c",
+          "botao": "#e8b62e"
+        },
+        "gravata": {
+          "cor": "#e8b62e"
+        },
+        "calca": {
+          "cor": "#16275e"
+        },
+        "chapeu": null,
+        "capa": {
+          "cor": "#16275e",
+          "borda": "#e8b62e",
+          "fecho": "#e8b62e",
+          "forro": "#233d8c",
+          "gola_alta": true
+        }
+      },
+      "chef": {
+        "_estilo": "o chef estrelado: chapéu alto, avental azul com estrela dourada",
+        "avental": {
+          "cor": "#233d8c",
+          "emblemaForma": "estrela",
+          "emblema": "#e8b62e"
+        },
+        "camisa": {
+          "botoes": "#e8b62e"
+        },
+        "item": {
+          "tipo": "frigideira"
+        }
+      }
+    }
+  }
+}

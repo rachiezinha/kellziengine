@@ -1,0 +1,24 @@
+{
+  "_como_usar": "Voz de cada personagem na Fish Audio (reference_id do modelo de voz). Troque pelos IDs das suas vozes (fish.audio > sua voz > o código no endereço). 'modelo' é o motor de fala da Fish Audio. O modelo 's2.1-pro-free' é gratuito na API; os pagos (ex.: 's1') pedem crédito de API em fish.audio > Developers > Billing.",
+  "modelo": "s2.1-pro-free",
+  "penelope": {
+    "id": "5b5a485751824c1993e210602cee16cb",
+    "nome_da_voz": "Voz feminina (jovem, animada)"
+  },
+  "morgana": {
+    "id": "0aac60cf610a457b80b62a9bc3bdc50c",
+    "nome_da_voz": "garota do blog (calma, levemente sarcástica)"
+  },
+  "kenji": {
+    "id": "a17425935f8a44f3ab6b8e5e9dca953d",
+    "nome_da_voz": "Rapaz 25 Anos (enérgico)"
+  },
+  "augusto": {
+    "id": "0ba1afd27db44eb2b4cb27fd331b93aa",
+    "nome_da_voz": "Narrador de Histórias e Ciências (claro, certinho)"
+  },
+  "damiao": {
+    "id": "4b02d057165c4798b0ceba194b765e90",
+    "nome_da_voz": "alex jovem (claro, enérgico)"
+  }
+}
