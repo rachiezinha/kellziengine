@@ -1,0 +1,13 @@
+{
+  "name": "kellziengine",
+  "owner": {
+    "name": "rachiezinha"
+  },
+  "plugins": [
+    {
+      "name": "aventuras-quinta-categoria",
+      "description": "Plugin de animação da Kellzi Studios",
+      "source": "./aventuras-quinta-categoria-plugin/aventuras-quinta-categoria"
+    }
+  ]
+}
